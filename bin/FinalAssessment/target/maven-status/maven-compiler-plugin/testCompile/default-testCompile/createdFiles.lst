@@ -1,0 +1,11 @@
+com\qentelli\FinalAssessment\tests\RegistrationTest.class
+com\qentelli\FinalAssessment\tests\LoginTest.class
+com\qentelli\FinalAssessment\api\FetchUserAPI.class
+com\qentelli\FinalAssessment\tests\NegativeTransferTest.class
+com\qentelli\FinalAssessment\tests\ApiTest.class
+com\qentelli\FinalAssessment\tests\UIAPIIntegrationTest.class
+com\qentelli\FinalAssessment\api\FetchDynamicUser.class
+com\qentelli\FinalAssessment\tests\AccountServiceTest.class
+com\qentelli\FinalAssessment\api\AuthAPI.class
+com\qentelli\FinalAssessment\tests\TransactionHistoryTest.class
+com\qentelli\FinalAssessment\api\UserAPI.class

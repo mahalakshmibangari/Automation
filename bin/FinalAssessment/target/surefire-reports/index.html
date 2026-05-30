@@ -1,0 +1,602 @@
+<!DOCTYPE html>
+
+<html>
+  <head>
+  <meta charset='utf-8'>
+  <title>TestNG reports</title>
+
+    <link type="text/css" href="testng-reports1.css" rel="stylesheet" id="ultra" />
+    <link type="text/css" href="testng-reports.css" rel="stylesheet" id="retro" disabled="false"/>
+    <script type="text/javascript" src="jquery-3.6.0.min.js"></script>
+    <script type="text/javascript" src="testng-reports.js"></script>
+    <script type="text/javascript" src="https://www.google.com/jsapi"></script>
+    <script type='text/javascript'>
+      google.load('visualization', '1', {packages:['table']});
+      google.setOnLoadCallback(drawTable);
+      var suiteTableInitFunctions = new Array();
+      var suiteTableData = new Array();
+    </script>
+    <!--
+      <script type="text/javascript" src="jquery-ui/js/jquery-ui-1.8.16.custom.min.js"></script>
+     -->
+  </head>
+
+  <body>    <div class="top-banner-root">
+      <span class="top-banner-title-font">Test results</span>
+      <button id="button" class="button">Switch Retro Theme</button> <!-- button -->
+      <br/>
+      <span class="top-banner-font-1">1 suite</span>
+    </div> <!-- top-banner-root -->
+    <div class="navigator-root">
+      <div class="navigator-suite-header">
+        <span>All suites</span>
+        <a href="#" title="Collapse/expand all the suites" class="collapse-all-link">
+          <img src="collapseall.gif" class="collapse-all-icon">
+          </img> <!-- collapse-all-icon -->
+        </a> <!-- collapse-all-link -->
+      </div> <!-- navigator-suite-header -->
+      <div class="suite">
+        <div class="rounded-window">
+          <div class="suite-header light-rounded-window-top">
+            <a href="#" panel-name="suite-Enterprise_Banking_Suite" class="navigator-link">
+              <span class="suite-name border-passed">Enterprise Banking Suite</span>
+            </a> <!-- navigator-link -->
+          </div> <!-- suite-header light-rounded-window-top -->
+          <div class="navigator-suite-content">
+            <div class="suite-section-title">
+              <span>Info</span>
+            </div> <!-- suite-section-title -->
+            <div class="suite-section-content">
+              <ul>
+                <li>
+                  <a href="#" panel-name="test-xml-Enterprise_Banking_Suite" class="navigator-link ">
+                    <span>C:\Automation Testing\FinalProject\FinalAssessment\testng.xml</span>
+                  </a> <!-- navigator-link  -->
+                </li>
+                <li>
+                  <a href="#" panel-name="testlist-Enterprise_Banking_Suite" class="navigator-link ">
+                    <span class="test-stats">3 tests</span>
+                  </a> <!-- navigator-link  -->
+                </li>
+                <li>
+                  <a href="#" panel-name="group-Enterprise_Banking_Suite" class="navigator-link ">
+                    <span>0 groups</span>
+                  </a> <!-- navigator-link  -->
+                </li>
+                <li>
+                  <a href="#" panel-name="times-Enterprise_Banking_Suite" class="navigator-link ">
+                    <span>Times</span>
+                  </a> <!-- navigator-link  -->
+                </li>
+                <li>
+                  <a href="#" panel-name="reporter-Enterprise_Banking_Suite" class="navigator-link ">
+                    <span>Reporter output</span>
+                  </a> <!-- navigator-link  -->
+                </li>
+                <li>
+                  <a href="#" panel-name="ignored-methods-Enterprise_Banking_Suite" class="navigator-link ">
+                    <span>Ignored methods</span>
+                  </a> <!-- navigator-link  -->
+                </li>
+                <li>
+                  <a href="#" panel-name="chronological-Enterprise_Banking_Suite" class="navigator-link ">
+                    <span>Chronological view</span>
+                  </a> <!-- navigator-link  -->
+                </li>
+              </ul>
+            </div> <!-- suite-section-content -->
+            <div class="result-section">
+              <div class="suite-section-title">
+                <span>Results</span>
+              </div> <!-- suite-section-title -->
+              <div class="suite-section-content">
+                <ul>
+                  <li>
+                    <span class="method-stats">11 methods,   11 passed</span>
+                  </li>
+                  <li>
+                    <span class="method-list-title passed">Passed methods</span>
+                    <span class="show-or-hide-methods passed">
+                      <a href="#" panel-name="suite-Enterprise_Banking_Suite" class="hide-methods passed suite-Enterprise_Banking_Suite"> (hide)</a> <!-- hide-methods passed suite-Enterprise_Banking_Suite -->
+                      <a href="#" panel-name="suite-Enterprise_Banking_Suite" class="show-methods passed suite-Enterprise_Banking_Suite"> (show)</a> <!-- show-methods passed suite-Enterprise_Banking_Suite -->
+                    </span>
+                    <div class="method-list-content passed suite-Enterprise_Banking_Suite">
+                      <span>
+                        <img src="passed.png" width="3%"/>
+                        <a href="#" panel-name="suite-Enterprise_Banking_Suite" title="com.qentelli.FinalAssessment.tests.ApiTest" class="method navigator-link" hash-for-method="createUserTest">createUserTest</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="passed.png" width="3%"/>
+                        <a href="#" panel-name="suite-Enterprise_Banking_Suite" title="com.qentelli.FinalAssessment.tests.ApiTest" class="method navigator-link" hash-for-method="fetchUserTest">fetchUserTest</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="passed.png" width="3%"/>
+                        <a href="#" panel-name="suite-Enterprise_Banking_Suite" title="com.qentelli.FinalAssessment.tests.NegativeTransferTest" class="method navigator-link" hash-for-method="invalidTransferAmountTest">invalidTransferAmountTest</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="passed.png" width="3%"/>
+                        <a href="#" panel-name="suite-Enterprise_Banking_Suite" title="com.qentelli.FinalAssessment.tests.ApiTest" class="method navigator-link" hash-for-method="loginApiTest">loginApiTest</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="passed.png" width="3%"/>
+                        <a href="#" panel-name="suite-Enterprise_Banking_Suite" title="com.qentelli.FinalAssessment.tests.RegistrationTest" class="method navigator-link" hash-for-method="negativeRegistrationTest">negativeRegistrationTest</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="passed.png" width="3%"/>
+                        <a href="#" panel-name="suite-Enterprise_Banking_Suite" title="com.qentelli.FinalAssessment.tests.TransactionHistoryTest" class="method navigator-link" hash-for-method="transactionHistoryValidationTest">transactionHistoryValidationTest</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="passed.png" width="3%"/>
+                        <a href="#" panel-name="suite-Enterprise_Banking_Suite" title="com.qentelli.FinalAssessment.tests.AccountServiceTest" class="method navigator-link" hash-for-method="transferFundsTest">transferFundsTest</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="passed.png" width="3%"/>
+                        <a href="#" panel-name="suite-Enterprise_Banking_Suite" title="com.qentelli.FinalAssessment.tests.NegativeTransferTest" class="method navigator-link" hash-for-method="transferWithoutDestinationAccountTest">transferWithoutDestinationAccountTest</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="passed.png" width="3%"/>
+                        <a href="#" panel-name="suite-Enterprise_Banking_Suite" title="com.qentelli.FinalAssessment.tests.LoginTest" class="method navigator-link" hash-for-method="validLoginTest">validLoginTest</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="passed.png" width="3%"/>
+                        <a href="#" panel-name="suite-Enterprise_Banking_Suite" title="com.qentelli.FinalAssessment.tests.RegistrationTest" class="method navigator-link" hash-for-method="validRegistrationTest">validRegistrationTest</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="passed.png" width="3%"/>
+                        <a href="#" panel-name="suite-Enterprise_Banking_Suite" title="com.qentelli.FinalAssessment.tests.UIAPIIntegrationTest" class="method navigator-link" hash-for-method="verifyUIAndAPIIntegrationWorkflow">verifyUIAndAPIIntegrationWorkflow</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                    </div> <!-- method-list-content passed suite-Enterprise_Banking_Suite -->
+                  </li>
+                </ul>
+              </div> <!-- suite-section-content -->
+            </div> <!-- result-section -->
+          </div> <!-- navigator-suite-content -->
+        </div> <!-- rounded-window -->
+      </div> <!-- suite -->
+    </div> <!-- navigator-root -->
+    <div class="wrapper">
+      <div class="main-panel-root">
+        <div panel-name="suite-Enterprise_Banking_Suite" class="panel Enterprise_Banking_Suite">
+          <div class="suite-Enterprise_Banking_Suite-class-passed">
+            <div class="main-panel-header rounded-window-top">
+              <img src="passed.png"/>
+              <span class="class-name">com.qentelli.FinalAssessment.tests.ApiTest</span>
+            </div> <!-- main-panel-header rounded-window-top -->
+            <div class="main-panel-content rounded-window-bottom">
+              <div class="method">
+                <div class="method-content">
+                  <a name="createUserTest">
+                  </a> <!-- createUserTest -->
+                  <span class="method-name">createUserTest</span>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+              <div class="method">
+                <div class="method-content">
+                  <a name="fetchUserTest">
+                  </a> <!-- fetchUserTest -->
+                  <span class="method-name">fetchUserTest</span>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+              <div class="method">
+                <div class="method-content">
+                  <a name="loginApiTest">
+                  </a> <!-- loginApiTest -->
+                  <span class="method-name">loginApiTest</span>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+            </div> <!-- main-panel-content rounded-window-bottom -->
+          </div> <!-- suite-Enterprise_Banking_Suite-class-passed -->
+          <div class="suite-Enterprise_Banking_Suite-class-passed">
+            <div class="main-panel-header rounded-window-top">
+              <img src="passed.png"/>
+              <span class="class-name">com.qentelli.FinalAssessment.tests.NegativeTransferTest</span>
+            </div> <!-- main-panel-header rounded-window-top -->
+            <div class="main-panel-content rounded-window-bottom">
+              <div class="method">
+                <div class="method-content">
+                  <a name="invalidTransferAmountTest">
+                  </a> <!-- invalidTransferAmountTest -->
+                  <span class="method-name">invalidTransferAmountTest</span>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+              <div class="method">
+                <div class="method-content">
+                  <a name="transferWithoutDestinationAccountTest">
+                  </a> <!-- transferWithoutDestinationAccountTest -->
+                  <span class="method-name">transferWithoutDestinationAccountTest</span>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+            </div> <!-- main-panel-content rounded-window-bottom -->
+          </div> <!-- suite-Enterprise_Banking_Suite-class-passed -->
+          <div class="suite-Enterprise_Banking_Suite-class-passed">
+            <div class="main-panel-header rounded-window-top">
+              <img src="passed.png"/>
+              <span class="class-name">com.qentelli.FinalAssessment.tests.TransactionHistoryTest</span>
+            </div> <!-- main-panel-header rounded-window-top -->
+            <div class="main-panel-content rounded-window-bottom">
+              <div class="method">
+                <div class="method-content">
+                  <a name="transactionHistoryValidationTest">
+                  </a> <!-- transactionHistoryValidationTest -->
+                  <span class="method-name">transactionHistoryValidationTest</span>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+            </div> <!-- main-panel-content rounded-window-bottom -->
+          </div> <!-- suite-Enterprise_Banking_Suite-class-passed -->
+          <div class="suite-Enterprise_Banking_Suite-class-passed">
+            <div class="main-panel-header rounded-window-top">
+              <img src="passed.png"/>
+              <span class="class-name">com.qentelli.FinalAssessment.tests.RegistrationTest</span>
+            </div> <!-- main-panel-header rounded-window-top -->
+            <div class="main-panel-content rounded-window-bottom">
+              <div class="method">
+                <div class="method-content">
+                  <a name="negativeRegistrationTest">
+                  </a> <!-- negativeRegistrationTest -->
+                  <span class="method-name">negativeRegistrationTest</span>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+              <div class="method">
+                <div class="method-content">
+                  <a name="validRegistrationTest">
+                  </a> <!-- validRegistrationTest -->
+                  <span class="method-name">validRegistrationTest</span>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+            </div> <!-- main-panel-content rounded-window-bottom -->
+          </div> <!-- suite-Enterprise_Banking_Suite-class-passed -->
+          <div class="suite-Enterprise_Banking_Suite-class-passed">
+            <div class="main-panel-header rounded-window-top">
+              <img src="passed.png"/>
+              <span class="class-name">com.qentelli.FinalAssessment.tests.AccountServiceTest</span>
+            </div> <!-- main-panel-header rounded-window-top -->
+            <div class="main-panel-content rounded-window-bottom">
+              <div class="method">
+                <div class="method-content">
+                  <a name="transferFundsTest">
+                  </a> <!-- transferFundsTest -->
+                  <span class="method-name">transferFundsTest</span>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+            </div> <!-- main-panel-content rounded-window-bottom -->
+          </div> <!-- suite-Enterprise_Banking_Suite-class-passed -->
+          <div class="suite-Enterprise_Banking_Suite-class-passed">
+            <div class="main-panel-header rounded-window-top">
+              <img src="passed.png"/>
+              <span class="class-name">com.qentelli.FinalAssessment.tests.LoginTest</span>
+            </div> <!-- main-panel-header rounded-window-top -->
+            <div class="main-panel-content rounded-window-bottom">
+              <div class="method">
+                <div class="method-content">
+                  <a name="validLoginTest">
+                  </a> <!-- validLoginTest -->
+                  <span class="method-name">validLoginTest</span>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+            </div> <!-- main-panel-content rounded-window-bottom -->
+          </div> <!-- suite-Enterprise_Banking_Suite-class-passed -->
+          <div class="suite-Enterprise_Banking_Suite-class-passed">
+            <div class="main-panel-header rounded-window-top">
+              <img src="passed.png"/>
+              <span class="class-name">com.qentelli.FinalAssessment.tests.UIAPIIntegrationTest</span>
+            </div> <!-- main-panel-header rounded-window-top -->
+            <div class="main-panel-content rounded-window-bottom">
+              <div class="method">
+                <div class="method-content">
+                  <a name="verifyUIAndAPIIntegrationWorkflow">
+                  </a> <!-- verifyUIAndAPIIntegrationWorkflow -->
+                  <span class="method-name">verifyUIAndAPIIntegrationWorkflow</span>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+            </div> <!-- main-panel-content rounded-window-bottom -->
+          </div> <!-- suite-Enterprise_Banking_Suite-class-passed -->
+        </div> <!-- panel Enterprise_Banking_Suite -->
+        <div panel-name="test-xml-Enterprise_Banking_Suite" class="panel">
+          <div class="main-panel-header rounded-window-top">
+            <span class="header-content">C:\Automation Testing\FinalProject\FinalAssessment\testng.xml</span>
+          </div> <!-- main-panel-header rounded-window-top -->
+          <div class="main-panel-content rounded-window-bottom">
+            <pre>
+&lt;?xml version=&quot;1.0&quot; encoding=&quot;UTF-8&quot;?&gt;
+&lt;!DOCTYPE suite SYSTEM &quot;https://testng.org/testng-1.0.dtd&quot;&gt;
+&lt;suite name=&quot;Enterprise Banking Suite&quot; guice-stage=&quot;DEVELOPMENT&quot; verbose=&quot;0&quot;&gt;
+  &lt;test thread-count=&quot;5&quot; name=&quot;Registration_Login_Flow&quot; verbose=&quot;0&quot;&gt;
+    &lt;classes&gt;
+      &lt;class name=&quot;com.qentelli.FinalAssessment.tests.RegistrationTest&quot;/&gt;
+      &lt;class name=&quot;com.qentelli.FinalAssessment.tests.LoginTest&quot;/&gt;
+    &lt;/classes&gt;
+  &lt;/test&gt; &lt;!-- Registration_Login_Flow --&gt;
+  &lt;test thread-count=&quot;5&quot; name=&quot;Account_Transaction_Flow&quot; verbose=&quot;0&quot;&gt;
+    &lt;classes&gt;
+      &lt;class name=&quot;com.qentelli.FinalAssessment.tests.AccountServiceTest&quot;/&gt;
+      &lt;class name=&quot;com.qentelli.FinalAssessment.tests.TransactionHistoryTest&quot;/&gt;
+    &lt;/classes&gt;
+  &lt;/test&gt; &lt;!-- Account_Transaction_Flow --&gt;
+  &lt;test thread-count=&quot;3&quot; parallel=&quot;classes&quot; name=&quot;Parallel_Independent_Tests&quot; verbose=&quot;0&quot;&gt;
+    &lt;classes&gt;
+      &lt;class name=&quot;com.qentelli.FinalAssessment.tests.NegativeTransferTest&quot;/&gt;
+      &lt;class name=&quot;com.qentelli.FinalAssessment.tests.ApiTest&quot;/&gt;
+      &lt;class name=&quot;com.qentelli.FinalAssessment.tests.UIAPIIntegrationTest&quot;/&gt;
+    &lt;/classes&gt;
+  &lt;/test&gt; &lt;!-- Parallel_Independent_Tests --&gt;
+&lt;/suite&gt; &lt;!-- Enterprise Banking Suite --&gt;
+            </pre>
+          </div> <!-- main-panel-content rounded-window-bottom -->
+        </div> <!-- panel -->
+        <div panel-name="testlist-Enterprise_Banking_Suite" class="panel">
+          <div class="main-panel-header rounded-window-top">
+            <span class="header-content">Tests for Enterprise Banking Suite</span>
+          </div> <!-- main-panel-header rounded-window-top -->
+          <div class="main-panel-content rounded-window-bottom">
+            <ul>
+              <li>
+                <span class="test-name">Registration_Login_Flow (2 classes)</span>
+              </li>
+              <li>
+                <span class="test-name">Account_Transaction_Flow (2 classes)</span>
+              </li>
+              <li>
+                <span class="test-name">Parallel_Independent_Tests (3 classes)</span>
+              </li>
+            </ul>
+          </div> <!-- main-panel-content rounded-window-bottom -->
+        </div> <!-- panel -->
+        <div panel-name="group-Enterprise_Banking_Suite" class="panel">
+          <div class="main-panel-header rounded-window-top">
+            <span class="header-content">Groups for Enterprise Banking Suite</span>
+          </div> <!-- main-panel-header rounded-window-top -->
+          <div class="main-panel-content rounded-window-bottom">
+          </div> <!-- main-panel-content rounded-window-bottom -->
+        </div> <!-- panel -->
+        <div panel-name="times-Enterprise_Banking_Suite" class="panel">
+          <div class="main-panel-header rounded-window-top">
+            <span class="header-content">Times for Enterprise Banking Suite</span>
+          </div> <!-- main-panel-header rounded-window-top -->
+          <div class="main-panel-content rounded-window-bottom">
+            <div class="times-div">
+              <script type="text/javascript">
+suiteTableInitFunctions.push('tableData_Enterprise_Banking_Suite');
+function tableData_Enterprise_Banking_Suite() {
+var data = new google.visualization.DataTable();
+data.addColumn('number', 'Number');
+data.addColumn('string', 'Method');
+data.addColumn('string', 'Class');
+data.addColumn('number', 'Time (ms)');
+data.addRows(11);
+data.setCell(0, 0, 0)
+data.setCell(0, 1, 'transferFundsTest')
+data.setCell(0, 2, 'com.qentelli.FinalAssessment.tests.AccountServiceTest')
+data.setCell(0, 3, 33971);
+data.setCell(1, 0, 1)
+data.setCell(1, 1, 'transactionHistoryValidationTest')
+data.setCell(1, 2, 'com.qentelli.FinalAssessment.tests.TransactionHistoryTest')
+data.setCell(1, 3, 6884);
+data.setCell(2, 0, 2)
+data.setCell(2, 1, 'loginApiTest')
+data.setCell(2, 2, 'com.qentelli.FinalAssessment.tests.ApiTest')
+data.setCell(2, 3, 4766);
+data.setCell(3, 0, 3)
+data.setCell(3, 1, 'verifyUIAndAPIIntegrationWorkflow')
+data.setCell(3, 2, 'com.qentelli.FinalAssessment.tests.UIAPIIntegrationTest')
+data.setCell(3, 3, 4588);
+data.setCell(4, 0, 4)
+data.setCell(4, 1, 'negativeRegistrationTest')
+data.setCell(4, 2, 'com.qentelli.FinalAssessment.tests.RegistrationTest')
+data.setCell(4, 3, 1939);
+data.setCell(5, 0, 5)
+data.setCell(5, 1, 'validRegistrationTest')
+data.setCell(5, 2, 'com.qentelli.FinalAssessment.tests.RegistrationTest')
+data.setCell(5, 3, 1853);
+data.setCell(6, 0, 6)
+data.setCell(6, 1, 'invalidTransferAmountTest')
+data.setCell(6, 2, 'com.qentelli.FinalAssessment.tests.NegativeTransferTest')
+data.setCell(6, 3, 1760);
+data.setCell(7, 0, 7)
+data.setCell(7, 1, 'transferWithoutDestinationAccountTest')
+data.setCell(7, 2, 'com.qentelli.FinalAssessment.tests.NegativeTransferTest')
+data.setCell(7, 3, 1364);
+data.setCell(8, 0, 8)
+data.setCell(8, 1, 'validLoginTest')
+data.setCell(8, 2, 'com.qentelli.FinalAssessment.tests.LoginTest')
+data.setCell(8, 3, 991);
+data.setCell(9, 0, 9)
+data.setCell(9, 1, 'fetchUserTest')
+data.setCell(9, 2, 'com.qentelli.FinalAssessment.tests.ApiTest')
+data.setCell(9, 3, 404);
+data.setCell(10, 0, 10)
+data.setCell(10, 1, 'createUserTest')
+data.setCell(10, 2, 'com.qentelli.FinalAssessment.tests.ApiTest')
+data.setCell(10, 3, 369);
+window.suiteTableData['Enterprise_Banking_Suite']= { tableData: data, tableDiv: 'times-div-Enterprise_Banking_Suite'}
+return data;
+}
+              </script>
+              <span class="suite-total-time">Total running time: 58 seconds</span>
+              <div id="times-div-Enterprise_Banking_Suite">
+              </div> <!-- times-div-Enterprise_Banking_Suite -->
+            </div> <!-- times-div -->
+          </div> <!-- main-panel-content rounded-window-bottom -->
+        </div> <!-- panel -->
+        <div panel-name="reporter-Enterprise_Banking_Suite" class="panel">
+          <div class="main-panel-header rounded-window-top">
+            <span class="header-content">Reporter output for Enterprise Banking Suite</span>
+          </div> <!-- main-panel-header rounded-window-top -->
+          <div class="main-panel-content rounded-window-bottom">
+          </div> <!-- main-panel-content rounded-window-bottom -->
+        </div> <!-- panel -->
+        <div panel-name="ignored-methods-Enterprise_Banking_Suite" class="panel">
+          <div class="main-panel-header rounded-window-top">
+            <span class="header-content">0 ignored methods</span>
+          </div> <!-- main-panel-header rounded-window-top -->
+          <div class="main-panel-content rounded-window-bottom">
+          </div> <!-- main-panel-content rounded-window-bottom -->
+        </div> <!-- panel -->
+        <div panel-name="chronological-Enterprise_Banking_Suite" class="panel">
+          <div class="main-panel-header rounded-window-top">
+            <span class="header-content">Methods in chronological order</span>
+          </div> <!-- main-panel-header rounded-window-top -->
+          <div class="main-panel-content rounded-window-bottom">
+            <div class="chronological-class">
+              <div class="chronological-class-name">com.qentelli.FinalAssessment.tests.RegistrationTest</div> <!-- chronological-class-name -->
+              <div class="configuration-method before">
+                <span class="method-name">setup</span>
+                <span class="method-start">0 ms</span>
+              </div> <!-- configuration-method before -->
+              <div class="test-method">
+                <span class="method-name">negativeRegistrationTest</span>
+                <span class="method-start">3637 ms</span>
+              </div> <!-- test-method -->
+              <div class="configuration-method after">
+                <span class="method-name">tearDown</span>
+                <span class="method-start">5587 ms</span>
+              </div> <!-- configuration-method after -->
+              <div class="configuration-method before">
+                <span class="method-name">setup</span>
+                <span class="method-start">5790 ms</span>
+              </div> <!-- configuration-method before -->
+              <div class="test-method">
+                <span class="method-name">validRegistrationTest</span>
+                <span class="method-start">8443 ms</span>
+              </div> <!-- test-method -->
+              <div class="configuration-method after">
+                <span class="method-name">tearDown</span>
+                <span class="method-start">10296 ms</span>
+              </div> <!-- configuration-method after -->
+            </div> <!-- chronological-class -->
+            <div class="chronological-class">
+              <div class="chronological-class-name">com.qentelli.FinalAssessment.tests.LoginTest</div> <!-- chronological-class-name -->
+              <div class="configuration-method before">
+                <span class="method-name">setup</span>
+                <span class="method-start">10525 ms</span>
+              </div> <!-- configuration-method before -->
+              <div class="test-method">
+                <span class="method-name">validLoginTest</span>
+                <span class="method-start">12846 ms</span>
+              </div> <!-- test-method -->
+              <div class="configuration-method after">
+                <span class="method-name">tearDown</span>
+                <span class="method-start">13837 ms</span>
+              </div> <!-- configuration-method after -->
+            </div> <!-- chronological-class -->
+            <div class="chronological-class">
+              <div class="chronological-class-name">com.qentelli.FinalAssessment.tests.AccountServiceTest</div> <!-- chronological-class-name -->
+              <div class="configuration-method before">
+                <span class="method-name">setup</span>
+                <span class="method-start">14356 ms</span>
+              </div> <!-- configuration-method before -->
+              <div class="test-method">
+                <span class="method-name">transferFundsTest</span>
+                <span class="method-start">16843 ms</span>
+              </div> <!-- test-method -->
+              <div class="configuration-method after">
+                <span class="method-name">tearDown</span>
+                <span class="method-start">50814 ms</span>
+              </div> <!-- configuration-method after -->
+            </div> <!-- chronological-class -->
+            <div class="chronological-class">
+              <div class="chronological-class-name">com.qentelli.FinalAssessment.tests.TransactionHistoryTest</div> <!-- chronological-class-name -->
+              <div class="configuration-method before">
+                <span class="method-name">setup</span>
+                <span class="method-start">51074 ms</span>
+              </div> <!-- configuration-method before -->
+              <div class="test-method">
+                <span class="method-name">transactionHistoryValidationTest</span>
+                <span class="method-start">53400 ms</span>
+              </div> <!-- test-method -->
+              <div class="configuration-method after">
+                <span class="method-name">tearDown</span>
+                <span class="method-start">60284 ms</span>
+              </div> <!-- configuration-method after -->
+            </div> <!-- chronological-class -->
+            <div class="chronological-class">
+              <div class="chronological-class-name">com.qentelli.FinalAssessment.tests.ApiTest</div> <!-- chronological-class-name -->
+              <div class="test-method">
+                <span class="method-name">loginApiTest</span>
+                <span class="method-start">60584 ms</span>
+              </div> <!-- test-method -->
+            </div> <!-- chronological-class -->
+            <div class="chronological-class">
+              <div class="chronological-class-name">com.qentelli.FinalAssessment.tests.NegativeTransferTest</div> <!-- chronological-class-name -->
+              <div class="configuration-method before">
+                <span class="method-name">setup</span>
+                <span class="method-start">60584 ms</span>
+              </div> <!-- configuration-method before -->
+            </div> <!-- chronological-class -->
+            <div class="chronological-class">
+              <div class="chronological-class-name">com.qentelli.FinalAssessment.tests.UIAPIIntegrationTest</div> <!-- chronological-class-name -->
+              <div class="configuration-method before">
+                <span class="method-name">setup</span>
+                <span class="method-start">60584 ms</span>
+              </div> <!-- configuration-method before -->
+              <div class="test-method">
+                <span class="method-name">verifyUIAndAPIIntegrationWorkflow</span>
+                <span class="method-start">63464 ms</span>
+              </div> <!-- test-method -->
+            </div> <!-- chronological-class -->
+            <div class="chronological-class">
+              <div class="chronological-class-name">com.qentelli.FinalAssessment.tests.NegativeTransferTest</div> <!-- chronological-class-name -->
+              <div class="test-method">
+                <span class="method-name">invalidTransferAmountTest</span>
+                <span class="method-start">63581 ms</span>
+              </div> <!-- test-method -->
+              <div class="configuration-method after">
+                <span class="method-name">tearDown</span>
+                <span class="method-start">65342 ms</span>
+              </div> <!-- configuration-method after -->
+            </div> <!-- chronological-class -->
+            <div class="chronological-class">
+              <div class="chronological-class-name">com.qentelli.FinalAssessment.tests.ApiTest</div> <!-- chronological-class-name -->
+              <div class="test-method">
+                <span class="method-name">createUserTest</span>
+                <span class="method-start">65351 ms</span>
+              </div> <!-- test-method -->
+            </div> <!-- chronological-class -->
+            <div class="chronological-class">
+              <div class="chronological-class-name">com.qentelli.FinalAssessment.tests.NegativeTransferTest</div> <!-- chronological-class-name -->
+              <div class="configuration-method before">
+                <span class="method-name">setup</span>
+                <span class="method-start">65694 ms</span>
+              </div> <!-- configuration-method before -->
+            </div> <!-- chronological-class -->
+            <div class="chronological-class">
+              <div class="chronological-class-name">com.qentelli.FinalAssessment.tests.ApiTest</div> <!-- chronological-class-name -->
+              <div class="test-method">
+                <span class="method-name">fetchUserTest</span>
+                <span class="method-start">65720 ms</span>
+              </div> <!-- test-method -->
+            </div> <!-- chronological-class -->
+            <div class="chronological-class">
+              <div class="chronological-class-name">com.qentelli.FinalAssessment.tests.UIAPIIntegrationTest</div> <!-- chronological-class-name -->
+              <div class="configuration-method after">
+                <span class="method-name">tearDown</span>
+                <span class="method-start">68053 ms</span>
+              </div> <!-- configuration-method after -->
+            </div> <!-- chronological-class -->
+            <div class="chronological-class">
+              <div class="chronological-class-name">com.qentelli.FinalAssessment.tests.NegativeTransferTest</div> <!-- chronological-class-name -->
+              <div class="test-method">
+                <span class="method-name">transferWithoutDestinationAccountTest</span>
+                <span class="method-start">68263 ms</span>
+              </div> <!-- test-method -->
+              <div class="configuration-method after">
+                <span class="method-name">tearDown</span>
+                <span class="method-start">69627 ms</span>
+              </div> <!-- configuration-method after -->
+          </div> <!-- main-panel-content rounded-window-bottom -->
+        </div> <!-- panel -->
+      </div> <!-- main-panel-root -->
+    </div> <!-- wrapper -->
+  </body>
+<script type="text/javascript" src="testng-reports2.js"></script>
+</html>

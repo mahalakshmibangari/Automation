@@ -1,0 +1,137 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testng-results ignored="0" total="11" passed="11" failed="0" skipped="0">
+  <reporter-output>
+  </reporter-output>
+  <suite started-at="2026-05-26T01:11:58 IST" name="Enterprise Banking Suite" finished-at="2026-05-26T01:13:07 IST" duration-ms="69178">
+    <groups>
+    </groups>
+    <test started-at="2026-05-26T01:11:58 IST" name="Registration_Login_Flow" finished-at="2026-05-26T01:12:12 IST" duration-ms="14194">
+      <class name="com.qentelli.FinalAssessment.tests.LoginTest">
+        <test-method is-config="true" signature="setup()[pri:0, instance:com.qentelli.FinalAssessment.tests.LoginTest@7e22550a]" started-at="2026-05-26T01:12:08 IST" name="setup" finished-at="2026-05-26T01:12:11 IST" duration-ms="2297" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setup -->
+        <test-method signature="validLoginTest()[pri:0, instance:com.qentelli.FinalAssessment.tests.LoginTest@7e22550a]" started-at="2026-05-26T01:12:11 IST" name="validLoginTest" finished-at="2026-05-26T01:12:12 IST" duration-ms="981" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- validLoginTest -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:com.qentelli.FinalAssessment.tests.LoginTest@7e22550a]" started-at="2026-05-26T01:12:12 IST" name="tearDown" finished-at="2026-05-26T01:12:12 IST" duration-ms="198" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+      </class> <!-- com.qentelli.FinalAssessment.tests.LoginTest -->
+      <class name="com.qentelli.FinalAssessment.tests.RegistrationTest">
+        <test-method is-config="true" signature="setup()[pri:0, instance:com.qentelli.FinalAssessment.tests.RegistrationTest@312ab28e]" started-at="2026-05-26T01:11:58 IST" name="setup" finished-at="2026-05-26T01:12:02 IST" duration-ms="4147" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setup -->
+        <test-method signature="negativeRegistrationTest()[pri:0, instance:com.qentelli.FinalAssessment.tests.RegistrationTest@312ab28e]" started-at="2026-05-26T01:12:02 IST" name="negativeRegistrationTest" finished-at="2026-05-26T01:12:04 IST" duration-ms="1888" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- negativeRegistrationTest -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:com.qentelli.FinalAssessment.tests.RegistrationTest@312ab28e]" started-at="2026-05-26T01:12:04 IST" name="tearDown" finished-at="2026-05-26T01:12:04 IST" duration-ms="296" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+        <test-method is-config="true" signature="setup()[pri:0, instance:com.qentelli.FinalAssessment.tests.RegistrationTest@312ab28e]" started-at="2026-05-26T01:12:04 IST" name="setup" finished-at="2026-05-26T01:12:06 IST" duration-ms="2459" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setup -->
+        <test-method signature="validRegistrationTest()[pri:0, instance:com.qentelli.FinalAssessment.tests.RegistrationTest@312ab28e]" started-at="2026-05-26T01:12:06 IST" name="validRegistrationTest" finished-at="2026-05-26T01:12:08 IST" duration-ms="1647" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- validRegistrationTest -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:com.qentelli.FinalAssessment.tests.RegistrationTest@312ab28e]" started-at="2026-05-26T01:12:08 IST" name="tearDown" finished-at="2026-05-26T01:12:08 IST" duration-ms="220" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+      </class> <!-- com.qentelli.FinalAssessment.tests.RegistrationTest -->
+    </test> <!-- Registration_Login_Flow -->
+    <test started-at="2026-05-26T01:12:12 IST" name="Account_Transaction_Flow" finished-at="2026-05-26T01:12:58 IST" duration-ms="45804">
+      <class name="com.qentelli.FinalAssessment.tests.AccountServiceTest">
+        <test-method is-config="true" signature="setup()[pri:0, instance:com.qentelli.FinalAssessment.tests.AccountServiceTest@13006998]" started-at="2026-05-26T01:12:12 IST" name="setup" finished-at="2026-05-26T01:12:14 IST" duration-ms="2236" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setup -->
+        <test-method signature="transferFundsTest()[pri:0, instance:com.qentelli.FinalAssessment.tests.AccountServiceTest@13006998]" started-at="2026-05-26T01:12:14 IST" name="transferFundsTest" finished-at="2026-05-26T01:12:48 IST" duration-ms="33977" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- transferFundsTest -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:com.qentelli.FinalAssessment.tests.AccountServiceTest@13006998]" started-at="2026-05-26T01:12:48 IST" name="tearDown" finished-at="2026-05-26T01:12:48 IST" duration-ms="252" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+      </class> <!-- com.qentelli.FinalAssessment.tests.AccountServiceTest -->
+      <class name="com.qentelli.FinalAssessment.tests.TransactionHistoryTest">
+        <test-method is-config="true" signature="setup()[pri:0, instance:com.qentelli.FinalAssessment.tests.TransactionHistoryTest@37fbe4a8]" started-at="2026-05-26T01:12:48 IST" name="setup" finished-at="2026-05-26T01:12:51 IST" duration-ms="2289" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setup -->
+        <test-method signature="transactionHistoryValidationTest()[pri:0, instance:com.qentelli.FinalAssessment.tests.TransactionHistoryTest@37fbe4a8]" started-at="2026-05-26T01:12:51 IST" name="transactionHistoryValidationTest" finished-at="2026-05-26T01:12:58 IST" duration-ms="6832" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- transactionHistoryValidationTest -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:com.qentelli.FinalAssessment.tests.TransactionHistoryTest@37fbe4a8]" started-at="2026-05-26T01:12:58 IST" name="tearDown" finished-at="2026-05-26T01:12:58 IST" duration-ms="213" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+      </class> <!-- com.qentelli.FinalAssessment.tests.TransactionHistoryTest -->
+    </test> <!-- Account_Transaction_Flow -->
+    <test started-at="2026-05-26T01:12:58 IST" name="Parallel_Independent_Tests" finished-at="2026-05-26T01:13:07 IST" duration-ms="8872">
+      <class name="com.qentelli.FinalAssessment.tests.ApiTest">
+        <test-method signature="loginApiTest()[pri:1, instance:com.qentelli.FinalAssessment.tests.ApiTest@f31c0c6]" started-at="2026-05-26T01:12:58 IST" name="loginApiTest" finished-at="2026-05-26T01:13:02 IST" duration-ms="4228" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- loginApiTest -->
+        <test-method signature="createUserTest()[pri:2, instance:com.qentelli.FinalAssessment.tests.ApiTest@f31c0c6]" started-at="2026-05-26T01:13:02 IST" name="createUserTest" finished-at="2026-05-26T01:13:02 IST" duration-ms="313" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- createUserTest -->
+        <test-method signature="fetchUserTest()[pri:3, instance:com.qentelli.FinalAssessment.tests.ApiTest@f31c0c6]" started-at="2026-05-26T01:13:02 IST" name="fetchUserTest" finished-at="2026-05-26T01:13:03 IST" duration-ms="416" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- fetchUserTest -->
+      </class> <!-- com.qentelli.FinalAssessment.tests.ApiTest -->
+      <class name="com.qentelli.FinalAssessment.tests.NegativeTransferTest">
+        <test-method is-config="true" signature="setup()[pri:0, instance:com.qentelli.FinalAssessment.tests.NegativeTransferTest@51768776]" started-at="2026-05-26T01:12:58 IST" name="setup" finished-at="2026-05-26T01:13:01 IST" duration-ms="2900" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setup -->
+        <test-method signature="invalidTransferAmountTest()[pri:0, instance:com.qentelli.FinalAssessment.tests.NegativeTransferTest@51768776]" started-at="2026-05-26T01:13:01 IST" name="invalidTransferAmountTest" finished-at="2026-05-26T01:13:02 IST" duration-ms="1676" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- invalidTransferAmountTest -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:com.qentelli.FinalAssessment.tests.NegativeTransferTest@51768776]" started-at="2026-05-26T01:13:02 IST" name="tearDown" finished-at="2026-05-26T01:13:03 IST" duration-ms="247" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+        <test-method is-config="true" signature="setup()[pri:0, instance:com.qentelli.FinalAssessment.tests.NegativeTransferTest@51768776]" started-at="2026-05-26T01:13:03 IST" name="setup" finished-at="2026-05-26T01:13:05 IST" duration-ms="2554" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setup -->
+        <test-method signature="transferWithoutDestinationAccountTest()[pri:0, instance:com.qentelli.FinalAssessment.tests.NegativeTransferTest@51768776]" started-at="2026-05-26T01:13:05 IST" name="transferWithoutDestinationAccountTest" finished-at="2026-05-26T01:13:07 IST" duration-ms="1285" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- transferWithoutDestinationAccountTest -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:com.qentelli.FinalAssessment.tests.NegativeTransferTest@51768776]" started-at="2026-05-26T01:13:07 IST" name="tearDown" finished-at="2026-05-26T01:13:07 IST" duration-ms="200" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+      </class> <!-- com.qentelli.FinalAssessment.tests.NegativeTransferTest -->
+      <class name="com.qentelli.FinalAssessment.tests.UIAPIIntegrationTest">
+        <test-method is-config="true" signature="setup()[pri:0, instance:com.qentelli.FinalAssessment.tests.UIAPIIntegrationTest@b93aad]" started-at="2026-05-26T01:12:58 IST" name="setup" finished-at="2026-05-26T01:13:01 IST" duration-ms="2923" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setup -->
+        <test-method signature="verifyUIAndAPIIntegrationWorkflow()[pri:0, instance:com.qentelli.FinalAssessment.tests.UIAPIIntegrationTest@b93aad]" started-at="2026-05-26T01:13:01 IST" name="verifyUIAndAPIIntegrationWorkflow" finished-at="2026-05-26T01:13:05 IST" duration-ms="3726" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- verifyUIAndAPIIntegrationWorkflow -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:com.qentelli.FinalAssessment.tests.UIAPIIntegrationTest@b93aad]" started-at="2026-05-26T01:13:05 IST" name="tearDown" finished-at="2026-05-26T01:13:05 IST" duration-ms="212" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+      </class> <!-- com.qentelli.FinalAssessment.tests.UIAPIIntegrationTest -->
+    </test> <!-- Parallel_Independent_Tests -->
+  </suite> <!-- Enterprise Banking Suite -->
+</testng-results>

@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+<suite name="Failed suite [Enterprise Banking Suite]" guice-stage="DEVELOPMENT">
+  <test thread-count="5" parallel="classes" name="ParallelTests(failed)">
+    <classes>
+      <class name="com.qentelli.FinalAssessment.tests.TransactionHistoryTest">
+        <methods>
+          <include name="transactionHistoryValidationTest"/>
+          <include name="setup"/>
+          <include name="tearDown"/>
+        </methods>
+      </class> <!-- com.qentelli.FinalAssessment.tests.TransactionHistoryTest -->
+    </classes>
+  </test> <!-- ParallelTests(failed) -->
+</suite> <!-- Failed suite [Enterprise Banking Suite] -->

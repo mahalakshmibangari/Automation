@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+
+<suite name="Enterprise Banking Suite">
+
+    <!-- Registration must finish before Login -->
+    <test name="Registration_Login_Flow">
+
+        <classes>
+            <class name="com.qentelli.FinalAssessment.tests.RegistrationTest"/>
+            <class name="com.qentelli.FinalAssessment.tests.LoginTest"/>
+        </classes>
+
+    </test>
+
+
+    <!-- Account Service must finish before Transaction History -->
+    <test name="Account_Transaction_Flow">
+
+        <classes>
+            <class name="com.qentelli.FinalAssessment.tests.AccountServiceTest"/>
+            <class name="com.qentelli.FinalAssessment.tests.TransactionHistoryTest"/>
+        </classes>
+
+    </test>
+
+
+    <!-- Independent tests execute in parallel -->
+    <test name="Parallel_Independent_Tests"
+          parallel="classes"
+          thread-count="3">
+
+        <classes>
+
+            <class name="com.qentelli.FinalAssessment.tests.NegativeTransferTest"/>
+
+            <class name="com.qentelli.FinalAssessment.tests.ApiTest"/>
+
+            <class name="com.qentelli.FinalAssessment.tests.UIAPIIntegrationTest"/>
+
+        </classes>
+
+    </test>
+
+</suite>

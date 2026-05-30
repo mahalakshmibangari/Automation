@@ -1,0 +1,371 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="https://maven.apache.org/surefire/maven-surefire-plugin/xsd/surefire-test-report-3.0.xsd" version="3.0" name="TestSuite" time="71.167" tests="11" errors="0" skipped="0" failures="0">
+  <properties>
+    <property name="java.specification.version" value="17"/>
+    <property name="webdriver.chrome.driver" value="C:\Users\chakri.kottana\.cache\selenium\chromedriver\win64\148.0.7778.178\chromedriver.exe"/>
+    <property name="sun.cpu.isalist" value="amd64"/>
+    <property name="sun.jnu.encoding" value="Cp1252"/>
+    <property name="java.class.path" value="C:\Automation Testing\FinalProject\FinalAssessment\target\test-classes;C:\Automation Testing\FinalProject\FinalAssessment\target\classes;C:\Users\chakri.kottana\.m2\repository\org\seleniumhq\selenium\selenium-java\4.21.0\selenium-java-4.21.0.jar;C:\Users\chakri.kottana\.m2\repository\org\seleniumhq\selenium\selenium-api\4.21.0\selenium-api-4.21.0.jar;C:\Users\chakri.kottana\.m2\repository\org\seleniumhq\selenium\selenium-chrome-driver\4.21.0\selenium-chrome-driver-4.21.0.jar;C:\Users\chakri.kottana\.m2\repository\com\google\auto\service\auto-service-annotations\1.1.1\auto-service-annotations-1.1.1.jar;C:\Users\chakri.kottana\.m2\repository\org\seleniumhq\selenium\selenium-chromium-driver\4.21.0\selenium-chromium-driver-4.21.0.jar;C:\Users\chakri.kottana\.m2\repository\org\seleniumhq\selenium\selenium-json\4.21.0\selenium-json-4.21.0.jar;C:\Users\chakri.kottana\.m2\repository\org\seleniumhq\selenium\selenium-manager\4.21.0\selenium-manager-4.21.0.jar;C:\Users\chakri.kottana\.m2\repository\org\seleniumhq\selenium\selenium-devtools-v123\4.21.0\selenium-devtools-v123-4.21.0.jar;C:\Users\chakri.kottana\.m2\repository\org\seleniumhq\selenium\selenium-devtools-v124\4.21.0\selenium-devtools-v124-4.21.0.jar;C:\Users\chakri.kottana\.m2\repository\org\seleniumhq\selenium\selenium-devtools-v125\4.21.0\selenium-devtools-v125-4.21.0.jar;C:\Users\chakri.kottana\.m2\repository\org\seleniumhq\selenium\selenium-devtools-v85\4.21.0\selenium-devtools-v85-4.21.0.jar;C:\Users\chakri.kottana\.m2\repository\org\seleniumhq\selenium\selenium-edge-driver\4.21.0\selenium-edge-driver-4.21.0.jar;C:\Users\chakri.kottana\.m2\repository\org\seleniumhq\selenium\selenium-firefox-driver\4.21.0\selenium-firefox-driver-4.21.0.jar;C:\Users\chakri.kottana\.m2\repository\org\seleniumhq\selenium\selenium-http\4.21.0\selenium-http-4.21.0.jar;C:\Users\chakri.kottana\.m2\repository\dev\failsafe\failsafe\3.3.2\failsafe-3.3.2.jar;C:\Users\chakri.kottana\.m2\repository\org\seleniumhq\selenium\selenium-ie-driver\4.21.0\selenium-ie-driver-4.21.0.jar;C:\Users\chakri.kottana\.m2\repository\org\seleniumhq\selenium\selenium-remote-driver\4.21.0\selenium-remote-driver-4.21.0.jar;C:\Users\chakri.kottana\.m2\repository\com\google\guava\guava\33.2.0-jre\guava-33.2.0-jre.jar;C:\Users\chakri.kottana\.m2\repository\com\google\guava\failureaccess\1.0.2\failureaccess-1.0.2.jar;C:\Users\chakri.kottana\.m2\repository\com\google\guava\listenablefuture\9999.0-empty-to-avoid-conflict-with-guava\listenablefuture-9999.0-empty-to-avoid-conflict-with-guava.jar;C:\Users\chakri.kottana\.m2\repository\com\google\code\findbugs\jsr305\3.0.2\jsr305-3.0.2.jar;C:\Users\chakri.kottana\.m2\repository\org\checkerframework\checker-qual\3.42.0\checker-qual-3.42.0.jar;C:\Users\chakri.kottana\.m2\repository\com\google\errorprone\error_prone_annotations\2.26.1\error_prone_annotations-2.26.1.jar;C:\Users\chakri.kottana\.m2\repository\com\google\j2objc\j2objc-annotations\3.0.0\j2objc-annotations-3.0.0.jar;C:\Users\chakri.kottana\.m2\repository\io\opentelemetry\semconv\opentelemetry-semconv\1.25.0-alpha\opentelemetry-semconv-1.25.0-alpha.jar;C:\Users\chakri.kottana\.m2\repository\io\opentelemetry\opentelemetry-api\1.38.0\opentelemetry-api-1.38.0.jar;C:\Users\chakri.kottana\.m2\repository\io\opentelemetry\opentelemetry-context\1.38.0\opentelemetry-context-1.38.0.jar;C:\Users\chakri.kottana\.m2\repository\io\opentelemetry\opentelemetry-exporter-logging\1.38.0\opentelemetry-exporter-logging-1.38.0.jar;C:\Users\chakri.kottana\.m2\repository\io\opentelemetry\opentelemetry-sdk-common\1.38.0\opentelemetry-sdk-common-1.38.0.jar;C:\Users\chakri.kottana\.m2\repository\io\opentelemetry\opentelemetry-sdk-extension-autoconfigure-spi\1.38.0\opentelemetry-sdk-extension-autoconfigure-spi-1.38.0.jar;C:\Users\chakri.kottana\.m2\repository\io\opentelemetry\opentelemetry-sdk-extension-autoconfigure\1.38.0\opentelemetry-sdk-extension-autoconfigure-1.38.0.jar;C:\Users\chakri.kottana\.m2\repository\io\opentelemetry\opentelemetry-api-incubator\1.38.0-alpha\opentelemetry-api-incubator-1.38.0-alpha.jar;C:\Users\chakri.kottana\.m2\repository\io\opentelemetry\opentelemetry-sdk-trace\1.38.0\opentelemetry-sdk-trace-1.38.0.jar;C:\Users\chakri.kottana\.m2\repository\io\opentelemetry\opentelemetry-sdk\1.38.0\opentelemetry-sdk-1.38.0.jar;C:\Users\chakri.kottana\.m2\repository\io\opentelemetry\opentelemetry-sdk-metrics\1.38.0\opentelemetry-sdk-metrics-1.38.0.jar;C:\Users\chakri.kottana\.m2\repository\io\opentelemetry\opentelemetry-sdk-logs\1.38.0\opentelemetry-sdk-logs-1.38.0.jar;C:\Users\chakri.kottana\.m2\repository\net\bytebuddy\byte-buddy\1.14.15\byte-buddy-1.14.15.jar;C:\Users\chakri.kottana\.m2\repository\org\seleniumhq\selenium\selenium-os\4.21.0\selenium-os-4.21.0.jar;C:\Users\chakri.kottana\.m2\repository\org\apache\commons\commons-exec\1.4.0\commons-exec-1.4.0.jar;C:\Users\chakri.kottana\.m2\repository\org\seleniumhq\selenium\selenium-safari-driver\4.21.0\selenium-safari-driver-4.21.0.jar;C:\Users\chakri.kottana\.m2\repository\org\seleniumhq\selenium\selenium-support\4.21.0\selenium-support-4.21.0.jar;C:\Users\chakri.kottana\.m2\repository\org\testng\testng\7.11.0\testng-7.11.0.jar;C:\Users\chakri.kottana\.m2\repository\org\slf4j\slf4j-api\2.0.16\slf4j-api-2.0.16.jar;C:\Users\chakri.kottana\.m2\repository\org\jcommander\jcommander\1.83\jcommander-1.83.jar;C:\Users\chakri.kottana\.m2\repository\org\webjars\jquery\3.7.1\jquery-3.7.1.jar;C:\Users\chakri.kottana\.m2\repository\io\github\bonigarcia\webdrivermanager\5.8.0\webdrivermanager-5.8.0.jar;C:\Users\chakri.kottana\.m2\repository\com\google\code\gson\gson\2.10.1\gson-2.10.1.jar;C:\Users\chakri.kottana\.m2\repository\com\github\docker-java\docker-java\3.3.6\docker-java-3.3.6.jar;C:\Users\chakri.kottana\.m2\repository\com\github\docker-java\docker-java-core\3.3.6\docker-java-core-3.3.6.jar;C:\Users\chakri.kottana\.m2\repository\com\github\docker-java\docker-java-api\3.3.6\docker-java-api-3.3.6.jar;C:\Users\chakri.kottana\.m2\repository\org\bouncycastle\bcpkix-jdk18on\1.76\bcpkix-jdk18on-1.76.jar;C:\Users\chakri.kottana\.m2\repository\org\bouncycastle\bcprov-jdk18on\1.76\bcprov-jdk18on-1.76.jar;C:\Users\chakri.kottana\.m2\repository\org\bouncycastle\bcutil-jdk18on\1.76\bcutil-jdk18on-1.76.jar;C:\Users\chakri.kottana\.m2\repository\org\slf4j\jcl-over-slf4j\1.7.30\jcl-over-slf4j-1.7.30.jar;C:\Users\chakri.kottana\.m2\repository\com\github\docker-java\docker-java-transport-httpclient5\3.3.6\docker-java-transport-httpclient5-3.3.6.jar;C:\Users\chakri.kottana\.m2\repository\com\github\docker-java\docker-java-transport\3.3.6\docker-java-transport-3.3.6.jar;C:\Users\chakri.kottana\.m2\repository\net\java\dev\jna\jna\5.13.0\jna-5.13.0.jar;C:\Users\chakri.kottana\.m2\repository\org\brotli\dec\0.1.2\dec-0.1.2.jar;C:\Users\chakri.kottana\.m2\repository\org\apache\commons\commons-lang3\3.14.0\commons-lang3-3.14.0.jar;C:\Users\chakri.kottana\.m2\repository\org\apache\commons\commons-compress\1.26.1\commons-compress-1.26.1.jar;C:\Users\chakri.kottana\.m2\repository\org\apache\httpcomponents\client5\httpclient5\5.2.1\httpclient5-5.2.1.jar;C:\Users\chakri.kottana\.m2\repository\org\apache\httpcomponents\core5\httpcore5\5.2\httpcore5-5.2.jar;C:\Users\chakri.kottana\.m2\repository\org\apache\httpcomponents\core5\httpcore5-h2\5.2\httpcore5-h2-5.2.jar;C:\Users\chakri.kottana\.m2\repository\io\rest-assured\rest-assured\5.5.0\rest-assured-5.5.0.jar;C:\Users\chakri.kottana\.m2\repository\org\apache\groovy\groovy\4.0.22\groovy-4.0.22.jar;C:\Users\chakri.kottana\.m2\repository\org\apache\groovy\groovy-xml\4.0.22\groovy-xml-4.0.22.jar;C:\Users\chakri.kottana\.m2\repository\org\apache\httpcomponents\httpclient\4.5.13\httpclient-4.5.13.jar;C:\Users\chakri.kottana\.m2\repository\org\apache\httpcomponents\httpcore\4.4.13\httpcore-4.4.13.jar;C:\Users\chakri.kottana\.m2\repository\commons-logging\commons-logging\1.2\commons-logging-1.2.jar;C:\Users\chakri.kottana\.m2\repository\org\apache\httpcomponents\httpmime\4.5.13\httpmime-4.5.13.jar;C:\Users\chakri.kottana\.m2\repository\org\hamcrest\hamcrest\2.2\hamcrest-2.2.jar;C:\Users\chakri.kottana\.m2\repository\org\ccil\cowan\tagsoup\tagsoup\1.2.1\tagsoup-1.2.1.jar;C:\Users\chakri.kottana\.m2\repository\io\rest-assured\json-path\5.5.0\json-path-5.5.0.jar;C:\Users\chakri.kottana\.m2\repository\org\apache\groovy\groovy-json\4.0.22\groovy-json-4.0.22.jar;C:\Users\chakri.kottana\.m2\repository\io\rest-assured\rest-assured-common\5.5.0\rest-assured-common-5.5.0.jar;C:\Users\chakri.kottana\.m2\repository\io\rest-assured\xml-path\5.5.0\xml-path-5.5.0.jar;C:\Users\chakri.kottana\.m2\repository\org\apache\poi\poi\5.2.5\poi-5.2.5.jar;C:\Users\chakri.kottana\.m2\repository\commons-codec\commons-codec\1.16.0\commons-codec-1.16.0.jar;C:\Users\chakri.kottana\.m2\repository\org\apache\commons\commons-collections4\4.4\commons-collections4-4.4.jar;C:\Users\chakri.kottana\.m2\repository\org\apache\commons\commons-math3\3.6.1\commons-math3-3.6.1.jar;C:\Users\chakri.kottana\.m2\repository\com\zaxxer\SparseBitSet\1.3\SparseBitSet-1.3.jar;C:\Users\chakri.kottana\.m2\repository\org\apache\poi\poi-ooxml\5.2.5\poi-ooxml-5.2.5.jar;C:\Users\chakri.kottana\.m2\repository\org\apache\poi\poi-ooxml-lite\5.2.5\poi-ooxml-lite-5.2.5.jar;C:\Users\chakri.kottana\.m2\repository\org\apache\xmlbeans\xmlbeans\5.2.0\xmlbeans-5.2.0.jar;C:\Users\chakri.kottana\.m2\repository\com\github\virtuald\curvesapi\1.08\curvesapi-1.08.jar;C:\Users\chakri.kottana\.m2\repository\com\aventstack\extentreports\5.1.1\extentreports-5.1.1.jar;C:\Users\chakri.kottana\.m2\repository\io\reactivex\rxjava3\rxjava\3.1.6\rxjava-3.1.6.jar;C:\Users\chakri.kottana\.m2\repository\org\reactivestreams\reactive-streams\1.0.4\reactive-streams-1.0.4.jar;C:\Users\chakri.kottana\.m2\repository\org\freemarker\freemarker\2.3.32\freemarker-2.3.32.jar;C:\Users\chakri.kottana\.m2\repository\org\projectlombok\lombok\1.18.26\lombok-1.18.26.jar;C:\Users\chakri.kottana\.m2\repository\org\apache\logging\log4j\log4j-api\2.23.1\log4j-api-2.23.1.jar;C:\Users\chakri.kottana\.m2\repository\org\apache\logging\log4j\log4j-core\2.23.1\log4j-core-2.23.1.jar;C:\Users\chakri.kottana\.m2\repository\commons-io\commons-io\2.15.1\commons-io-2.15.1.jar;C:\Users\chakri.kottana\.m2\repository\com\fasterxml\jackson\core\jackson-databind\2.17.1\jackson-databind-2.17.1.jar;C:\Users\chakri.kottana\.m2\repository\com\fasterxml\jackson\core\jackson-annotations\2.17.1\jackson-annotations-2.17.1.jar;C:\Users\chakri.kottana\.m2\repository\com\fasterxml\jackson\core\jackson-core\2.17.1\jackson-core-2.17.1.jar;"/>
+    <property name="java.vm.vendor" value="Oracle Corporation"/>
+    <property name="sun.arch.data.model" value="64"/>
+    <property name="user.variant" value=""/>
+    <property name="java.vendor.url" value="https://java.oracle.com/"/>
+    <property name="user.timezone" value="Asia/Calcutta"/>
+    <property name="os.name" value="Windows 11"/>
+    <property name="java.vm.specification.version" value="17"/>
+    <property name="sun.java.launcher" value="SUN_STANDARD"/>
+    <property name="user.country" value="IN"/>
+    <property name="sun.boot.library.path" value="C:\Program Files\Java\jdk-17\bin"/>
+    <property name="sun.java.command" value="C:\Users\chakri.kottana\AppData\Local\Temp\surefire5562796014742353061\surefirebooter-20260526012243139_3.jar C:\Users\chakri.kottana\AppData\Local\Temp\surefire5562796014742353061 2026-05-26T01-22-42_889-jvmRun1 surefire-20260526012243139_1tmp surefire_0-20260526012243139_2tmp"/>
+    <property name="jdk.debug" value="release"/>
+    <property name="surefire.test.class.path" value="C:\Automation Testing\FinalProject\FinalAssessment\target\test-classes;C:\Automation Testing\FinalProject\FinalAssessment\target\classes;C:\Users\chakri.kottana\.m2\repository\org\seleniumhq\selenium\selenium-java\4.21.0\selenium-java-4.21.0.jar;C:\Users\chakri.kottana\.m2\repository\org\seleniumhq\selenium\selenium-api\4.21.0\selenium-api-4.21.0.jar;C:\Users\chakri.kottana\.m2\repository\org\seleniumhq\selenium\selenium-chrome-driver\4.21.0\selenium-chrome-driver-4.21.0.jar;C:\Users\chakri.kottana\.m2\repository\com\google\auto\service\auto-service-annotations\1.1.1\auto-service-annotations-1.1.1.jar;C:\Users\chakri.kottana\.m2\repository\org\seleniumhq\selenium\selenium-chromium-driver\4.21.0\selenium-chromium-driver-4.21.0.jar;C:\Users\chakri.kottana\.m2\repository\org\seleniumhq\selenium\selenium-json\4.21.0\selenium-json-4.21.0.jar;C:\Users\chakri.kottana\.m2\repository\org\seleniumhq\selenium\selenium-manager\4.21.0\selenium-manager-4.21.0.jar;C:\Users\chakri.kottana\.m2\repository\org\seleniumhq\selenium\selenium-devtools-v123\4.21.0\selenium-devtools-v123-4.21.0.jar;C:\Users\chakri.kottana\.m2\repository\org\seleniumhq\selenium\selenium-devtools-v124\4.21.0\selenium-devtools-v124-4.21.0.jar;C:\Users\chakri.kottana\.m2\repository\org\seleniumhq\selenium\selenium-devtools-v125\4.21.0\selenium-devtools-v125-4.21.0.jar;C:\Users\chakri.kottana\.m2\repository\org\seleniumhq\selenium\selenium-devtools-v85\4.21.0\selenium-devtools-v85-4.21.0.jar;C:\Users\chakri.kottana\.m2\repository\org\seleniumhq\selenium\selenium-edge-driver\4.21.0\selenium-edge-driver-4.21.0.jar;C:\Users\chakri.kottana\.m2\repository\org\seleniumhq\selenium\selenium-firefox-driver\4.21.0\selenium-firefox-driver-4.21.0.jar;C:\Users\chakri.kottana\.m2\repository\org\seleniumhq\selenium\selenium-http\4.21.0\selenium-http-4.21.0.jar;C:\Users\chakri.kottana\.m2\repository\dev\failsafe\failsafe\3.3.2\failsafe-3.3.2.jar;C:\Users\chakri.kottana\.m2\repository\org\seleniumhq\selenium\selenium-ie-driver\4.21.0\selenium-ie-driver-4.21.0.jar;C:\Users\chakri.kottana\.m2\repository\org\seleniumhq\selenium\selenium-remote-driver\4.21.0\selenium-remote-driver-4.21.0.jar;C:\Users\chakri.kottana\.m2\repository\com\google\guava\guava\33.2.0-jre\guava-33.2.0-jre.jar;C:\Users\chakri.kottana\.m2\repository\com\google\guava\failureaccess\1.0.2\failureaccess-1.0.2.jar;C:\Users\chakri.kottana\.m2\repository\com\google\guava\listenablefuture\9999.0-empty-to-avoid-conflict-with-guava\listenablefuture-9999.0-empty-to-avoid-conflict-with-guava.jar;C:\Users\chakri.kottana\.m2\repository\com\google\code\findbugs\jsr305\3.0.2\jsr305-3.0.2.jar;C:\Users\chakri.kottana\.m2\repository\org\checkerframework\checker-qual\3.42.0\checker-qual-3.42.0.jar;C:\Users\chakri.kottana\.m2\repository\com\google\errorprone\error_prone_annotations\2.26.1\error_prone_annotations-2.26.1.jar;C:\Users\chakri.kottana\.m2\repository\com\google\j2objc\j2objc-annotations\3.0.0\j2objc-annotations-3.0.0.jar;C:\Users\chakri.kottana\.m2\repository\io\opentelemetry\semconv\opentelemetry-semconv\1.25.0-alpha\opentelemetry-semconv-1.25.0-alpha.jar;C:\Users\chakri.kottana\.m2\repository\io\opentelemetry\opentelemetry-api\1.38.0\opentelemetry-api-1.38.0.jar;C:\Users\chakri.kottana\.m2\repository\io\opentelemetry\opentelemetry-context\1.38.0\opentelemetry-context-1.38.0.jar;C:\Users\chakri.kottana\.m2\repository\io\opentelemetry\opentelemetry-exporter-logging\1.38.0\opentelemetry-exporter-logging-1.38.0.jar;C:\Users\chakri.kottana\.m2\repository\io\opentelemetry\opentelemetry-sdk-common\1.38.0\opentelemetry-sdk-common-1.38.0.jar;C:\Users\chakri.kottana\.m2\repository\io\opentelemetry\opentelemetry-sdk-extension-autoconfigure-spi\1.38.0\opentelemetry-sdk-extension-autoconfigure-spi-1.38.0.jar;C:\Users\chakri.kottana\.m2\repository\io\opentelemetry\opentelemetry-sdk-extension-autoconfigure\1.38.0\opentelemetry-sdk-extension-autoconfigure-1.38.0.jar;C:\Users\chakri.kottana\.m2\repository\io\opentelemetry\opentelemetry-api-incubator\1.38.0-alpha\opentelemetry-api-incubator-1.38.0-alpha.jar;C:\Users\chakri.kottana\.m2\repository\io\opentelemetry\opentelemetry-sdk-trace\1.38.0\opentelemetry-sdk-trace-1.38.0.jar;C:\Users\chakri.kottana\.m2\repository\io\opentelemetry\opentelemetry-sdk\1.38.0\opentelemetry-sdk-1.38.0.jar;C:\Users\chakri.kottana\.m2\repository\io\opentelemetry\opentelemetry-sdk-metrics\1.38.0\opentelemetry-sdk-metrics-1.38.0.jar;C:\Users\chakri.kottana\.m2\repository\io\opentelemetry\opentelemetry-sdk-logs\1.38.0\opentelemetry-sdk-logs-1.38.0.jar;C:\Users\chakri.kottana\.m2\repository\net\bytebuddy\byte-buddy\1.14.15\byte-buddy-1.14.15.jar;C:\Users\chakri.kottana\.m2\repository\org\seleniumhq\selenium\selenium-os\4.21.0\selenium-os-4.21.0.jar;C:\Users\chakri.kottana\.m2\repository\org\apache\commons\commons-exec\1.4.0\commons-exec-1.4.0.jar;C:\Users\chakri.kottana\.m2\repository\org\seleniumhq\selenium\selenium-safari-driver\4.21.0\selenium-safari-driver-4.21.0.jar;C:\Users\chakri.kottana\.m2\repository\org\seleniumhq\selenium\selenium-support\4.21.0\selenium-support-4.21.0.jar;C:\Users\chakri.kottana\.m2\repository\org\testng\testng\7.11.0\testng-7.11.0.jar;C:\Users\chakri.kottana\.m2\repository\org\slf4j\slf4j-api\2.0.16\slf4j-api-2.0.16.jar;C:\Users\chakri.kottana\.m2\repository\org\jcommander\jcommander\1.83\jcommander-1.83.jar;C:\Users\chakri.kottana\.m2\repository\org\webjars\jquery\3.7.1\jquery-3.7.1.jar;C:\Users\chakri.kottana\.m2\repository\io\github\bonigarcia\webdrivermanager\5.8.0\webdrivermanager-5.8.0.jar;C:\Users\chakri.kottana\.m2\repository\com\google\code\gson\gson\2.10.1\gson-2.10.1.jar;C:\Users\chakri.kottana\.m2\repository\com\github\docker-java\docker-java\3.3.6\docker-java-3.3.6.jar;C:\Users\chakri.kottana\.m2\repository\com\github\docker-java\docker-java-core\3.3.6\docker-java-core-3.3.6.jar;C:\Users\chakri.kottana\.m2\repository\com\github\docker-java\docker-java-api\3.3.6\docker-java-api-3.3.6.jar;C:\Users\chakri.kottana\.m2\repository\org\bouncycastle\bcpkix-jdk18on\1.76\bcpkix-jdk18on-1.76.jar;C:\Users\chakri.kottana\.m2\repository\org\bouncycastle\bcprov-jdk18on\1.76\bcprov-jdk18on-1.76.jar;C:\Users\chakri.kottana\.m2\repository\org\bouncycastle\bcutil-jdk18on\1.76\bcutil-jdk18on-1.76.jar;C:\Users\chakri.kottana\.m2\repository\org\slf4j\jcl-over-slf4j\1.7.30\jcl-over-slf4j-1.7.30.jar;C:\Users\chakri.kottana\.m2\repository\com\github\docker-java\docker-java-transport-httpclient5\3.3.6\docker-java-transport-httpclient5-3.3.6.jar;C:\Users\chakri.kottana\.m2\repository\com\github\docker-java\docker-java-transport\3.3.6\docker-java-transport-3.3.6.jar;C:\Users\chakri.kottana\.m2\repository\net\java\dev\jna\jna\5.13.0\jna-5.13.0.jar;C:\Users\chakri.kottana\.m2\repository\org\brotli\dec\0.1.2\dec-0.1.2.jar;C:\Users\chakri.kottana\.m2\repository\org\apache\commons\commons-lang3\3.14.0\commons-lang3-3.14.0.jar;C:\Users\chakri.kottana\.m2\repository\org\apache\commons\commons-compress\1.26.1\commons-compress-1.26.1.jar;C:\Users\chakri.kottana\.m2\repository\org\apache\httpcomponents\client5\httpclient5\5.2.1\httpclient5-5.2.1.jar;C:\Users\chakri.kottana\.m2\repository\org\apache\httpcomponents\core5\httpcore5\5.2\httpcore5-5.2.jar;C:\Users\chakri.kottana\.m2\repository\org\apache\httpcomponents\core5\httpcore5-h2\5.2\httpcore5-h2-5.2.jar;C:\Users\chakri.kottana\.m2\repository\io\rest-assured\rest-assured\5.5.0\rest-assured-5.5.0.jar;C:\Users\chakri.kottana\.m2\repository\org\apache\groovy\groovy\4.0.22\groovy-4.0.22.jar;C:\Users\chakri.kottana\.m2\repository\org\apache\groovy\groovy-xml\4.0.22\groovy-xml-4.0.22.jar;C:\Users\chakri.kottana\.m2\repository\org\apache\httpcomponents\httpclient\4.5.13\httpclient-4.5.13.jar;C:\Users\chakri.kottana\.m2\repository\org\apache\httpcomponents\httpcore\4.4.13\httpcore-4.4.13.jar;C:\Users\chakri.kottana\.m2\repository\commons-logging\commons-logging\1.2\commons-logging-1.2.jar;C:\Users\chakri.kottana\.m2\repository\org\apache\httpcomponents\httpmime\4.5.13\httpmime-4.5.13.jar;C:\Users\chakri.kottana\.m2\repository\org\hamcrest\hamcrest\2.2\hamcrest-2.2.jar;C:\Users\chakri.kottana\.m2\repository\org\ccil\cowan\tagsoup\tagsoup\1.2.1\tagsoup-1.2.1.jar;C:\Users\chakri.kottana\.m2\repository\io\rest-assured\json-path\5.5.0\json-path-5.5.0.jar;C:\Users\chakri.kottana\.m2\repository\org\apache\groovy\groovy-json\4.0.22\groovy-json-4.0.22.jar;C:\Users\chakri.kottana\.m2\repository\io\rest-assured\rest-assured-common\5.5.0\rest-assured-common-5.5.0.jar;C:\Users\chakri.kottana\.m2\repository\io\rest-assured\xml-path\5.5.0\xml-path-5.5.0.jar;C:\Users\chakri.kottana\.m2\repository\org\apache\poi\poi\5.2.5\poi-5.2.5.jar;C:\Users\chakri.kottana\.m2\repository\commons-codec\commons-codec\1.16.0\commons-codec-1.16.0.jar;C:\Users\chakri.kottana\.m2\repository\org\apache\commons\commons-collections4\4.4\commons-collections4-4.4.jar;C:\Users\chakri.kottana\.m2\repository\org\apache\commons\commons-math3\3.6.1\commons-math3-3.6.1.jar;C:\Users\chakri.kottana\.m2\repository\com\zaxxer\SparseBitSet\1.3\SparseBitSet-1.3.jar;C:\Users\chakri.kottana\.m2\repository\org\apache\poi\poi-ooxml\5.2.5\poi-ooxml-5.2.5.jar;C:\Users\chakri.kottana\.m2\repository\org\apache\poi\poi-ooxml-lite\5.2.5\poi-ooxml-lite-5.2.5.jar;C:\Users\chakri.kottana\.m2\repository\org\apache\xmlbeans\xmlbeans\5.2.0\xmlbeans-5.2.0.jar;C:\Users\chakri.kottana\.m2\repository\com\github\virtuald\curvesapi\1.08\curvesapi-1.08.jar;C:\Users\chakri.kottana\.m2\repository\com\aventstack\extentreports\5.1.1\extentreports-5.1.1.jar;C:\Users\chakri.kottana\.m2\repository\io\reactivex\rxjava3\rxjava\3.1.6\rxjava-3.1.6.jar;C:\Users\chakri.kottana\.m2\repository\org\reactivestreams\reactive-streams\1.0.4\reactive-streams-1.0.4.jar;C:\Users\chakri.kottana\.m2\repository\org\freemarker\freemarker\2.3.32\freemarker-2.3.32.jar;C:\Users\chakri.kottana\.m2\repository\org\projectlombok\lombok\1.18.26\lombok-1.18.26.jar;C:\Users\chakri.kottana\.m2\repository\org\apache\logging\log4j\log4j-api\2.23.1\log4j-api-2.23.1.jar;C:\Users\chakri.kottana\.m2\repository\org\apache\logging\log4j\log4j-core\2.23.1\log4j-core-2.23.1.jar;C:\Users\chakri.kottana\.m2\repository\commons-io\commons-io\2.15.1\commons-io-2.15.1.jar;C:\Users\chakri.kottana\.m2\repository\com\fasterxml\jackson\core\jackson-databind\2.17.1\jackson-databind-2.17.1.jar;C:\Users\chakri.kottana\.m2\repository\com\fasterxml\jackson\core\jackson-annotations\2.17.1\jackson-annotations-2.17.1.jar;C:\Users\chakri.kottana\.m2\repository\com\fasterxml\jackson\core\jackson-core\2.17.1\jackson-core-2.17.1.jar;"/>
+    <property name="sun.cpu.endian" value="little"/>
+    <property name="user.home" value="C:\Users\chakri.kottana"/>
+    <property name="user.language" value="en"/>
+    <property name="java.specification.vendor" value="Oracle Corporation"/>
+    <property name="java.version.date" value="2024-07-16"/>
+    <property name="java.home" value="C:\Program Files\Java\jdk-17"/>
+    <property name="file.separator" value="\"/>
+    <property name="basedir" value="C:\Automation Testing\FinalProject\FinalAssessment"/>
+    <property name="java.vm.compressedOopsMode" value="Zero based"/>
+    <property name="line.separator" value="&#10;"/>
+    <property name="java.vm.specification.vendor" value="Oracle Corporation"/>
+    <property name="java.specification.name" value="Java Platform API Specification"/>
+    <property name="surefire.real.class.path" value="C:\Users\chakri.kottana\AppData\Local\Temp\surefire5562796014742353061\surefirebooter-20260526012243139_3.jar"/>
+    <property name="user.script" value=""/>
+    <property name="sun.management.compiler" value="HotSpot 64-Bit Tiered Compilers"/>
+    <property name="java.runtime.version" value="17.0.12+8-LTS-286"/>
+    <property name="user.name" value="chakri.kottana"/>
+    <property name="path.separator" value=";"/>
+    <property name="os.version" value="10.0"/>
+    <property name="java.runtime.name" value="Java(TM) SE Runtime Environment"/>
+    <property name="file.encoding" value="Cp1252"/>
+    <property name="java.vm.name" value="Java HotSpot(TM) 64-Bit Server VM"/>
+    <property name="localRepository" value="C:\Users\chakri.kottana\.m2\repository"/>
+    <property name="java.vendor.url.bug" value="https://bugreport.java.com/bugreport/"/>
+    <property name="java.io.tmpdir" value="C:\Users\CHAKRI~1.KOT\AppData\Local\Temp\"/>
+    <property name="java.version" value="17.0.12"/>
+    <property name="user.dir" value="C:\Automation Testing\FinalProject\FinalAssessment"/>
+    <property name="os.arch" value="amd64"/>
+    <property name="java.vm.specification.name" value="Java Virtual Machine Specification"/>
+    <property name="sun.os.patch.level" value=""/>
+    <property name="native.encoding" value="Cp1252"/>
+    <property name="java.library.path" value="C:\Program Files\Java\jdk-17\bin;C:\WINDOWS\Sun\Java\bin;C:\WINDOWS\system32;C:\WINDOWS;C:\Resources\apache-maven-3.9.12\apache-maven-3.9.12/bin;C:\Program Files\Java\jdk-17/bin;C:\Program Files\Java\jdk-17/bin;C:\Program Files\Common Files\Oracle\Java\javapath;C:\Program Files\Microsoft MPI\Bin\;C:\WINDOWS\system32;C:\WINDOWS;C:\WINDOWS\System32\Wbem;C:\WINDOWS\System32\WindowsPowerShell\v1.0\;C:\WINDOWS\System32\OpenSSH\;C:\Program Files\Microsoft SQL Server\170\Tools\Binn\;C:\Program Files\Microsoft SQL Server\Client SDK\ODBC\170\Tools\Binn\;C:\Program Files (x86)\Microsoft SQL Server\170\Tools\Binn\;C:\Program Files\Microsoft SQL Server\Client SDK\ODBC\180\Tools\Binn\;C:\Program Files\Microsoft SQL Server\170\DTS\Binn\;C:\Program Files\nodejs\;C:\Program Files\Microsoft VS Code\bin;C:\Program Files\Microsoft\Azure Functions Core Tools\;C:\Program Files\Git\cmd;C:\Resources\apache-maven-3.9.12\apache-maven-3.9.12\bin;C:\Program Files\Java\jdk-17\bin;C:\Users\chakri.kottana\AppData\Local\Microsoft\WindowsApps;C:\Users\chakri.kottana\.dotnet\tools;C:\Users\chakri.kottana\AppData\Roaming\npm;."/>
+    <property name="java.vm.info" value="mixed mode, sharing"/>
+    <property name="java.vendor" value="Oracle Corporation"/>
+    <property name="java.vm.version" value="17.0.12+8-LTS-286"/>
+    <property name="sun.io.unicode.encoding" value="UnicodeLittle"/>
+    <property name="java.class.version" value="61.0"/>
+  </properties>
+  <testcase name="negativeRegistrationTest" classname="com.qentelli.FinalAssessment.tests.RegistrationTest" time="1.928">
+    <system-out><![CDATA[01:22:46 [main] INFO  com.qentelli.FinalAssessment.base.BaseTest - Launching browser with URL: https://parabank.parasoft.com/parabank/index.htm
+Test Started
+01:22:48 [main] INFO  com.qentelli.FinalAssessment.tests.RegistrationTest - Executing Negative Registration Test
+01:22:48 [main] INFO  com.qentelli.FinalAssessment.tests.RegistrationTest - Negative test data loaded - Missing last name
+01:22:49 [main] INFO  com.qentelli.FinalAssessment.pages.RegistrationPage - Registering user with username: user1779738769159
+Generated Username : user1779738769159
+Generated Password : Pass@1779738769159
+01:22:50 [main] INFO  com.qentelli.FinalAssessment.pages.RegistrationPage - Generated Password : Pass@1779738769159
+01:22:50 [main] INFO  com.qentelli.FinalAssessment.tests.RegistrationTest - Current URL after negative registration: https://parabank.parasoft.com/parabank/register.htm
+01:22:50 [main] INFO  com.qentelli.FinalAssessment.tests.RegistrationTest - Validation error displayed as expected: Last name is required.
+01:22:50 [main] INFO  com.qentelli.FinalAssessment.tests.RegistrationTest - Negative registration test passed
+]]></system-out>
+    <system-err><![CDATA[SLF4J(W): No SLF4J providers were found.
+SLF4J(W): Defaulting to no-operation (NOP) logger implementation
+SLF4J(W): See https://www.slf4j.org/codes.html#noProviders for further details.
+May 26, 2026 1:22:46 AM org.openqa.selenium.devtools.CdpVersionFinder findNearestMatch
+WARNING: Unable to find CDP implementation matching 148
+May 26, 2026 1:22:46 AM org.openqa.selenium.chromium.ChromiumDriver lambda$new$5
+WARNING: Unable to find version of CDP to use for 148.0.7778.179. You may need to include a dependency on a specific version of the CDP using something similar to `org.seleniumhq.selenium:selenium-devtools-v86:4.21.0` where the version ("v86") matches the version of the chromium-based browser you're using and the version number of the artifact is the same as Selenium's.
+]]></system-err>
+  </testcase>
+  <testcase name="validRegistrationTest" classname="com.qentelli.FinalAssessment.tests.RegistrationTest" time="1.853">
+    <system-out><![CDATA[Test Passed
+01:22:50 [main] INFO  com.qentelli.FinalAssessment.base.BaseTest - Closing browser
+01:22:51 [main] INFO  com.qentelli.FinalAssessment.base.BaseTest - Launching browser with URL: https://parabank.parasoft.com/parabank/index.htm
+Test Started
+01:22:53 [main] INFO  com.qentelli.FinalAssessment.tests.RegistrationTest - Executing Valid Registration Test
+01:22:53 [main] INFO  com.qentelli.FinalAssessment.tests.RegistrationTest - Registration data loaded successfully
+01:22:53 [main] INFO  com.qentelli.FinalAssessment.pages.RegistrationPage - Registering user with username: user1779738773983
+Generated Username : user1779738773983
+Generated Password : Pass@1779738773983
+01:22:54 [main] INFO  com.qentelli.FinalAssessment.pages.RegistrationPage - Generated Password : Pass@1779738773983
+01:22:55 [main] INFO  com.qentelli.FinalAssessment.tests.RegistrationTest - Registration completed with username: user1779738773983
+Credentials saved successfully
+01:22:55 [main] INFO  com.qentelli.FinalAssessment.tests.RegistrationTest - Current URL after registration: https://parabank.parasoft.com/parabank/register.htm
+01:22:55 [main] INFO  com.qentelli.FinalAssessment.tests.RegistrationTest - Valid registration test passed - Username: user1779738773983
+]]></system-out>
+    <system-err><![CDATA[May 26, 2026 1:22:51 AM org.openqa.selenium.devtools.CdpVersionFinder findNearestMatch
+WARNING: Unable to find CDP implementation matching 148
+May 26, 2026 1:22:51 AM org.openqa.selenium.chromium.ChromiumDriver lambda$new$5
+WARNING: Unable to find version of CDP to use for 148.0.7778.179. You may need to include a dependency on a specific version of the CDP using something similar to `org.seleniumhq.selenium:selenium-devtools-v86:4.21.0` where the version ("v86") matches the version of the chromium-based browser you're using and the version number of the artifact is the same as Selenium's.
+]]></system-err>
+  </testcase>
+  <testcase name="validLoginTest" classname="com.qentelli.FinalAssessment.tests.LoginTest" time="0.991">
+    <system-out><![CDATA[Test Passed
+01:22:55 [main] INFO  com.qentelli.FinalAssessment.base.BaseTest - Closing browser
+01:22:56 [main] INFO  com.qentelli.FinalAssessment.base.BaseTest - Launching browser with URL: https://parabank.parasoft.com/parabank/index.htm
+Test Started
+01:22:57 [main] INFO  com.qentelli.FinalAssessment.tests.LoginTest - Executing Valid Login Test
+01:22:57 [main] INFO  com.qentelli.FinalAssessment.tests.LoginTest - Logging in with latest registered username: user1779738773983
+01:22:58 [main] INFO  com.qentelli.FinalAssessment.tests.LoginTest - Current URL : https://parabank.parasoft.com/parabank/overview.htm
+01:22:58 [main] INFO  com.qentelli.FinalAssessment.tests.LoginTest - Valid login successful
+]]></system-out>
+    <system-err><![CDATA[May 26, 2026 1:22:56 AM org.openqa.selenium.devtools.CdpVersionFinder findNearestMatch
+WARNING: Unable to find CDP implementation matching 148
+May 26, 2026 1:22:56 AM org.openqa.selenium.chromium.ChromiumDriver lambda$new$5
+WARNING: Unable to find version of CDP to use for 148.0.7778.179. You may need to include a dependency on a specific version of the CDP using something similar to `org.seleniumhq.selenium:selenium-devtools-v86:4.21.0` where the version ("v86") matches the version of the chromium-based browser you're using and the version number of the artifact is the same as Selenium's.
+]]></system-err>
+  </testcase>
+  <testcase name="transferFundsTest" classname="com.qentelli.FinalAssessment.tests.AccountServiceTest" time="33.971">
+    <system-out><![CDATA[Test Passed
+01:22:58 [main] INFO  com.qentelli.FinalAssessment.base.BaseTest - Closing browser
+Execution Finished
+01:23:00 [main] INFO  com.qentelli.FinalAssessment.base.BaseTest - Launching browser with URL: https://parabank.parasoft.com/parabank/index.htm
+Test Started
+01:23:01 [main] INFO  com.qentelli.FinalAssessment.tests.AccountServiceTest - Executing Transfer Funds Test
+01:23:01 [main] INFO  com.qentelli.FinalAssessment.tests.AccountServiceTest - Latest generated user: user1779738773983
+01:23:02 [main] INFO  com.qentelli.FinalAssessment.tests.AccountServiceTest - Login successful
+01:23:02 [main] INFO  com.qentelli.FinalAssessment.tests.AccountServiceTest - Selected Account Type: SAVINGS
+01:23:03 [main] INFO  com.qentelli.FinalAssessment.tests.AccountServiceTest - Account created
+01:23:03 [main] INFO  com.qentelli.FinalAssessment.tests.AccountServiceTest - Generated Account Number: 120459
+01:23:04 [main] INFO  com.qentelli.FinalAssessment.tests.AccountServiceTest - Description: Fund Transfer_20260526_012304
+01:23:35 [main] INFO  com.qentelli.FinalAssessment.tests.AccountServiceTest - Transfer successful
+01:23:35 [main] INFO  com.qentelli.FinalAssessment.tests.AccountServiceTest - Amount validated
+01:23:35 [main] INFO  com.qentelli.FinalAssessment.tests.AccountServiceTest - Generated Account : 120459
+01:23:35 [main] INFO  com.qentelli.FinalAssessment.tests.AccountServiceTest - Transaction validated successfully
+]]></system-out>
+    <system-err><![CDATA[May 26, 2026 1:23:00 AM org.openqa.selenium.devtools.CdpVersionFinder findNearestMatch
+WARNING: Unable to find CDP implementation matching 148
+May 26, 2026 1:23:00 AM org.openqa.selenium.chromium.ChromiumDriver lambda$new$5
+WARNING: Unable to find version of CDP to use for 148.0.7778.179. You may need to include a dependency on a specific version of the CDP using something similar to `org.seleniumhq.selenium:selenium-devtools-v86:4.21.0` where the version ("v86") matches the version of the chromium-based browser you're using and the version number of the artifact is the same as Selenium's.
+]]></system-err>
+  </testcase>
+  <testcase name="transactionHistoryValidationTest" classname="com.qentelli.FinalAssessment.tests.TransactionHistoryTest" time="6.882">
+    <system-out><![CDATA[Test Passed
+01:23:35 [main] INFO  com.qentelli.FinalAssessment.base.BaseTest - Closing browser
+01:23:36 [main] INFO  com.qentelli.FinalAssessment.base.BaseTest - Launching browser with URL: https://parabank.parasoft.com/parabank/index.htm
+Test Started
+Latest Account:120459
+Opened Account:120459
+Transaction History Passed
+]]></system-out>
+    <system-err><![CDATA[May 26, 2026 1:23:36 AM org.openqa.selenium.devtools.CdpVersionFinder findNearestMatch
+WARNING: Unable to find CDP implementation matching 148
+May 26, 2026 1:23:36 AM org.openqa.selenium.chromium.ChromiumDriver lambda$new$5
+WARNING: Unable to find version of CDP to use for 148.0.7778.179. You may need to include a dependency on a specific version of the CDP using something similar to `org.seleniumhq.selenium:selenium-devtools-v86:4.21.0` where the version ("v86") matches the version of the chromium-based browser you're using and the version number of the artifact is the same as Selenium's.
+]]></system-err>
+  </testcase>
+  <testcase name="invalidTransferAmountTest" classname="com.qentelli.FinalAssessment.tests.NegativeTransferTest" time="1.761">
+    <system-out><![CDATA[Test Passed
+01:23:45 [main] INFO  com.qentelli.FinalAssessment.base.BaseTest - Closing browser
+Execution Finished
+Test Started
+01:23:45 [TestNG-test-Parallel_Independent_Tests-3] INFO  com.qentelli.FinalAssessment.tests.ApiTest - Executing Login API Test
+01:23:46 [TestNG-test-Parallel_Independent_Tests-1] INFO  com.qentelli.FinalAssessment.base.BaseTest - Launching browser with URL: https://parabank.parasoft.com/parabank/index.htm
+01:23:46 [TestNG-test-Parallel_Independent_Tests-2] INFO  com.qentelli.FinalAssessment.base.BaseTest - Launching browser with URL: https://parabank.parasoft.com/parabank/index.htm
+Email : eve.holt@reqres.in
+Password : cityslicka
+Test Started
+01:23:48 [TestNG-test-Parallel_Independent_Tests-2] INFO  com.qentelli.FinalAssessment.tests.UIAPIIntegrationTest - Starting UI + API + CSV Test
+Test Started
+API Response:
+{
+    "token": "QpwL5tke4Pnpja7X4",
+    "_meta": {
+        "powered_by": "ReqRes",
+        "docs_url": "https://app.reqres.in/documentation",
+        "upgrade_url": "https://app.reqres.in/upgrade",
+        "example_url": "https://app.reqres.in/examples/notes-app",
+        "variant": "v1_b",
+        "message": "This is a read-only demo endpoint. Sign up to create your own collections with full CRUD and auth.",
+        "cta": {
+            "label": "Get started",
+            "url": "https://app.reqres.in/upgrade"
+        },
+        "context": "legacy_success"
+    }
+}
+Fetch User API Response : 
+{
+    "data": {
+        "id": 1,
+        "email": "george.bluth@reqres.in",
+        "first_name": "George",
+        "last_name": "Bluth",
+        "avatar": "https://reqres.in/img/faces/1-image.jpg"
+    },
+    "support": {
+        "url": "https://benhowdle.im/first-cto-playbook?utm_source=reqres&utm_medium=json&utm_campaign=referral",
+        "text": "Become a better CTO. A playbook of painful stories and practical advice from a two-time startup CTO."
+    },
+    "_meta": {
+        "powered_by": "ReqRes",
+        "docs_url": "https://app.reqres.in/documentation",
+        "upgrade_url": "https://app.reqres.in/upgrade",
+        "example_url": "https://app.reqres.in/examples/notes-app",
+        "variant": "v1_b",
+        "message": "This is a read-only demo endpoint. Sign up to create your own collections with full CRUD and auth.",
+        "cta": {
+            "label": "Get started",
+            "url": "https://app.reqres.in/upgrade"
+        },
+        "context": "legacy_success"
+    }
+}
+]]></system-out>
+    <system-err><![CDATA[May 26, 2026 1:23:46 AM org.openqa.selenium.devtools.CdpVersionFinder findNearestMatch
+WARNING: Unable to find CDP implementation matching 148
+May 26, 2026 1:23:46 AM org.openqa.selenium.chromium.ChromiumDriver lambda$new$5
+WARNING: Unable to find version of CDP to use for 148.0.7778.179. You may need to include a dependency on a specific version of the CDP using something similar to `org.seleniumhq.selenium:selenium-devtools-v86:4.21.0` where the version ("v86") matches the version of the chromium-based browser you're using and the version number of the artifact is the same as Selenium's.
+May 26, 2026 1:23:46 AM org.openqa.selenium.devtools.CdpVersionFinder findNearestMatch
+WARNING: Unable to find CDP implementation matching 148
+May 26, 2026 1:23:46 AM org.openqa.selenium.chromium.ChromiumDriver lambda$new$5
+WARNING: Unable to find version of CDP to use for 148.0.7778.179. You may need to include a dependency on a specific version of the CDP using something similar to `org.seleniumhq.selenium:selenium-devtools-v86:4.21.0` where the version ("v86") matches the version of the chromium-based browser you're using and the version number of the artifact is the same as Selenium's.
+]]></system-err>
+  </testcase>
+  <testcase name="transferWithoutDestinationAccountTest" classname="com.qentelli.FinalAssessment.tests.NegativeTransferTest" time="1.364">
+    <system-out><![CDATA[Test Passed
+01:23:52 [TestNG-test-Parallel_Independent_Tests-2] INFO  com.qentelli.FinalAssessment.base.BaseTest - Closing browser
+Test Started
+]]></system-out>
+  </testcase>
+  <testcase name="loginApiTest" classname="com.qentelli.FinalAssessment.tests.ApiTest" time="1.777">
+    <system-out><![CDATA[Test Passed
+01:23:50 [TestNG-test-Parallel_Independent_Tests-1] INFO  com.qentelli.FinalAssessment.base.BaseTest - Closing browser
+Generated Token : QpwL5tke4Pnpja7X4
+Login API Response : {
+    "token": "QpwL5tke4Pnpja7X4",
+    "_meta": {
+        "powered_by": "ReqRes",
+        "docs_url": "https://app.reqres.in/documentation",
+        "upgrade_url": "https://app.reqres.in/upgrade",
+        "example_url": "https://app.reqres.in/examples/notes-app",
+        "variant": "v1_b",
+        "message": "This is a read-only demo endpoint. Sign up to create your own collections with full CRUD and auth.",
+        "cta": {
+            "label": "Get started",
+            "url": "https://app.reqres.in/upgrade"
+        },
+        "context": "legacy_success"
+    }
+}
+01:23:50 [TestNG-test-Parallel_Independent_Tests-3] INFO  com.qentelli.FinalAssessment.tests.ApiTest - Generated Token : QpwL5tke4Pnpja7X4
+01:23:50 [TestNG-test-Parallel_Independent_Tests-3] INFO  com.qentelli.FinalAssessment.tests.ApiTest - Login API Test passed
+]]></system-out>
+  </testcase>
+  <testcase name="createUserTest" classname="com.qentelli.FinalAssessment.tests.ApiTest" time="0.342">
+    <system-out><![CDATA[Test Passed
+Test Started
+01:23:50 [TestNG-test-Parallel_Independent_Tests-3] INFO  com.qentelli.FinalAssessment.tests.ApiTest - Executing Create User API Test
+API First Name : George
+API Last Name : Bluth
+API Email : george.bluth@reqres.in
+Runtime Username : george296198
+Generated User ID : 708
+Create User API Response : {
+    "name": "chakri",
+    "job": "Automation Engineer",
+    "id": "708",
+    "createdAt": "2026-05-25T19:51:15.614Z",
+    "_meta": {
+        "powered_by": "ReqRes",
+        "docs_url": "https://app.reqres.in/documentation",
+        "upgrade_url": "https://app.reqres.in/upgrade",
+        "example_url": "https://app.reqres.in/examples/notes-app",
+        "variant": "v1_b",
+        "message": "This is a read-only demo endpoint. Sign up to create your own collections with full CRUD and auth.",
+        "cta": {
+            "label": "Get started",
+            "url": "https://app.reqres.in/upgrade"
+        },
+        "context": "legacy_success"
+    }
+}
+01:23:50 [TestNG-test-Parallel_Independent_Tests-3] INFO  com.qentelli.FinalAssessment.tests.ApiTest - Generated User ID: 708
+01:23:50 [TestNG-test-Parallel_Independent_Tests-3] INFO  com.qentelli.FinalAssessment.tests.ApiTest - Runtime username in response: chakri
+01:23:50 [TestNG-test-Parallel_Independent_Tests-3] INFO  com.qentelli.FinalAssessment.tests.ApiTest - Generated User ID : 708
+01:23:50 [TestNG-test-Parallel_Independent_Tests-3] INFO  com.qentelli.FinalAssessment.tests.ApiTest - Create User API Test passed
+]]></system-out>
+  </testcase>
+  <testcase name="fetchUserTest" classname="com.qentelli.FinalAssessment.tests.ApiTest" time="0.397">
+    <system-out><![CDATA[Test Passed
+Test Started
+01:23:50 [TestNG-test-Parallel_Independent_Tests-3] INFO  com.qentelli.FinalAssessment.tests.ApiTest - Executing Fetch User API Test
+01:23:50 [TestNG-test-Parallel_Independent_Tests-3] INFO  com.qentelli.FinalAssessment.tests.ApiTest - Fetching user with ID: 2
+01:23:50 [TestNG-test-Parallel_Independent_Tests-3] INFO  com.qentelli.FinalAssessment.api.FetchUserAPI - Fetching user with ID: 2
+01:23:50 [TestNG-test-Parallel_Independent_Tests-3] INFO  com.qentelli.FinalAssessment.api.FetchUserAPI - Fetch user API response time: 382ms
+01:23:50 [TestNG-test-Parallel_Independent_Tests-3] INFO  com.qentelli.FinalAssessment.api.FetchUserAPI - Fetch user API response: {
+    "data": {
+        "id": 2,
+        "email": "janet.weaver@reqres.in",
+        "first_name": "Janet",
+        "last_name": "Weaver",
+        "avatar": "https://reqres.in/img/faces/2-image.jpg"
+    },
+    "support": {
+        "url": "https://benhowdle.im/first-cto-playbook?utm_source=reqres&utm_medium=json&utm_campaign=referral",
+        "text": "Become a better CTO. A playbook of painful stories and practical advice from a two-time startup CTO."
+    },
+    "_meta": {
+        "powered_by": "ReqRes",
+        "docs_url": "https://app.reqres.in/documentation",
+        "upgrade_url": "https://app.reqres.in/upgrade",
+        "example_url": "https://app.reqres.in/examples/notes-app",
+        "variant": "v1_b",
+        "message": "This is a read-only demo endpoint. Sign up to create your own collections with full CRUD and auth.",
+        "cta": {
+            "label": "Get started",
+            "url": "https://app.reqres.in/upgrade"
+        },
+        "context": "legacy_success"
+    }
+}
+Fetch User API Response : {
+    "data": {
+        "id": 2,
+        "email": "janet.weaver@reqres.in",
+        "first_name": "Janet",
+        "last_name": "Weaver",
+        "avatar": "https://reqres.in/img/faces/2-image.jpg"
+    },
+    "support": {
+        "url": "https://benhowdle.im/first-cto-playbook?utm_source=reqres&utm_medium=json&utm_campaign=referral",
+        "text": "Become a better CTO. A playbook of painful stories and practical advice from a two-time startup CTO."
+    },
+    "_meta": {
+        "powered_by": "ReqRes",
+        "docs_url": "https://app.reqres.in/documentation",
+        "upgrade_url": "https://app.reqres.in/upgrade",
+        "example_url": "https://app.reqres.in/examples/notes-app",
+        "variant": "v1_b",
+        "message": "This is a read-only demo endpoint. Sign up to create your own collections with full CRUD and auth.",
+        "cta": {
+            "label": "Get started",
+            "url": "https://app.reqres.in/upgrade"
+        },
+        "context": "legacy_success"
+    }
+}
+01:23:50 [TestNG-test-Parallel_Independent_Tests-3] INFO  com.qentelli.FinalAssessment.tests.ApiTest - Response status code: 200
+01:23:50 [TestNG-test-Parallel_Independent_Tests-3] INFO  com.qentelli.FinalAssessment.tests.ApiTest - Response body length: 997
+01:23:50 [TestNG-test-Parallel_Independent_Tests-3] INFO  com.qentelli.FinalAssessment.tests.ApiTest - Response time: 382ms
+01:23:50 [TestNG-test-Parallel_Independent_Tests-3] INFO  com.qentelli.FinalAssessment.tests.ApiTest - Fetch User API Successful
+01:23:50 [TestNG-test-Parallel_Independent_Tests-3] INFO  com.qentelli.FinalAssessment.tests.ApiTest - Fetch User API Test passed
+]]></system-out>
+  </testcase>
+  <testcase name="verifyUIAndAPIIntegrationWorkflow" classname="com.qentelli.FinalAssessment.tests.UIAPIIntegrationTest" time="2.325">
+    <system-out><![CDATA[Test Passed
+01:23:51 [TestNG-test-Parallel_Independent_Tests-1] INFO  com.qentelli.FinalAssessment.base.BaseTest - Launching browser with URL: https://parabank.parasoft.com/parabank/index.htm
+01:23:52 [TestNG-test-Parallel_Independent_Tests-2] INFO  com.qentelli.FinalAssessment.pages.RegistrationforAPIUI - User registration completed
+01:23:52 [TestNG-test-Parallel_Independent_Tests-2] INFO  com.qentelli.FinalAssessment.tests.UIAPIIntegrationTest - Registration Successful
+01:23:52 [TestNG-test-Parallel_Independent_Tests-2] INFO  com.qentelli.FinalAssessment.tests.UIAPIIntegrationTest - User Automatically Logged In
+01:23:52 [TestNG-test-Parallel_Independent_Tests-2] INFO  com.qentelli.FinalAssessment.tests.UIAPIIntegrationTest - UI + API + CSV Integration Successful
+]]></system-out>
+    <system-err><![CDATA[May 26, 2026 1:23:51 AM org.openqa.selenium.devtools.CdpVersionFinder findNearestMatch
+WARNING: Unable to find CDP implementation matching 148
+May 26, 2026 1:23:51 AM org.openqa.selenium.chromium.ChromiumDriver lambda$new$5
+WARNING: Unable to find version of CDP to use for 148.0.7778.179. You may need to include a dependency on a specific version of the CDP using something similar to `org.seleniumhq.selenium:selenium-devtools-v86:4.21.0` where the version ("v86") matches the version of the chromium-based browser you're using and the version number of the artifact is the same as Selenium's.
+]]></system-err>
+  </testcase>
+</testsuite>
